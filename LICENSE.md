@@ -1,3 +1,8 @@
-# Proposed licenses for the release
+# Licensing
 
-Use the same split as the earlier census: Apache-2.0 for original software and Lean source, and CC BY 4.0 for original paper, figures, documentation and catalogue data, to the extent the author holds the relevant rights. See the [Apache-2.0 text](LICENSE-APACHE-2.0) and [CC BY 4.0 legal code](https://creativecommons.org/licenses/by/4.0/legalcode.en). Third-party material retains its own terms. These notices are staged for author review; this repository is still private.
+Guilherme Souza makes the original material in this repository available under the following licenses, to the extent that he holds the relevant rights:
+
+- **Software (Apache-2.0):** original Lean source, executable code, build configurations, and reproduction scripts. See [LICENSE-APACHE-2.0](LICENSE-APACHE-2.0).
+- **Research content (CC BY 4.0):** the original manuscript and LaTeX source, figures, documentation, and compiled census data. See the [Creative Commons Attribution 4.0 International legal code](https://creativecommons.org/licenses/by/4.0/legalcode.en).
+
+These licenses apply to their respective contents. Third-party material and dependencies retain their own licenses and notices. This statement does not assert exclusive rights over mathematical facts or over anything not protected by applicable law.

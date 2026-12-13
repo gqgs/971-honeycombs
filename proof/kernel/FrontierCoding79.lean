@@ -1,0 +1,25 @@
+import FrontierRowCoding
+import FrontierRow79
+namespace SquareHex.MixedMoves.Marked.NativeWalls.NativeTransfer.Small.Frontier.D79
+open Set Census Census.Geometry Canonical PairSearch KleinFans Template Internal MaterialCloud
+open SquareHex.E01Mass.Centered.Seams SquareHex.E01Mass.Centered.Seams.Packed.Numeric
+noncomputable section
+set_option maxRecDepth 65536
+set_option maxHeartbeats 0
+open H79
+private def reader0 : Reader H79.T raw000.T (H79.mask 0) raw000.mask :=
+  readFull H79.B 88 raw000 H79.field (H79.word 0) 0x4001040c10308102860a183880e2048a122858b183460d1c3c70f20408922650a95284c91122489942a54a1324448101e3878e1a3068c162c5091424407101c3050c1420406081820200080 (by decide +kernel)
+private def reader1 : Reader H79.T raw003.T (H79.mask 1) raw003.mask :=
+  readFull H79.B 88 raw003 H79.field (H79.word 1) 0x56a95aa52a14a84e9d3254c95223488d12144850203e78f9e3a70e9c366cd19305cb15284c9113464c172c54a1324448101e3878e1a3068c162c5091424407101c3050c1420406081820200080 (by decide +kernel)
+private def reader2 : Reader H79.T raw003.T (H79.mask 2) raw003.mask :=
+  readFull H79.B 88 raw003 H79.field (H79.word 2) 0x4001040c10308102860a183880e2048a122858b183460d1c3c70f20408922650a962e60c9a22489942a58b983268d9b3874e1d3c7cf1f40810a242891a446912a64a993a750a542954ad52b (by decide +kernel)
+def key : Fin 3→Code := (fun i=>(#[0,3,3])[i.val]!)
+def named : (i : Fin 3)→Reader H79.T (language (key i)).T (H79.mask i) (language (key i)).mask :=
+  Fin.cases reader0 (Fin.cases reader1 (Fin.cases reader2 (fun i=>Fin.elim0 i)))
+def coding : RowCoding 79 H79.row where
+  key := key
+  decoder i := original_reader H79.same (H79.bind i) (named i)
+  connected := H79.same ▸ connected_of_routes (H79.same ▸ valid 79) 0 (fun a=>⟨_,H79.routes a⟩)
+end
+end SquareHex.MixedMoves.Marked.NativeWalls.NativeTransfer.Small.Frontier.D79
+#print axioms SquareHex.MixedMoves.Marked.NativeWalls.NativeTransfer.Small.Frontier.D79.coding

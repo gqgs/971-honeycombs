@@ -1,0 +1,375 @@
+import SevenMaterialMoves000
+import SevenMaterialMoves010
+import SevenMaterialMoves020
+import SevenMaterialMoves030
+import SevenMaterialMoves040
+import SevenMaterialMoves050
+import SevenMaterialMoves060
+import SevenMaterialMoves070
+import SevenMaterialMoves080
+import SevenMaterialMoves090
+import SevenMaterialMoves100
+import SevenMaterialMoves110
+import SevenMaterialMoves120
+import SevenMaterialMoves130
+import SevenMaterialMoves140
+import SevenMaterialMoves150
+import SevenMaterialMoves160
+import SevenMaterialMoves170
+import SevenMaterialMoves180
+import SevenMaterialMoves190
+import SevenMaterialMoves200
+import SevenMaterialMoves210
+import SevenMaterialMoves220
+import SevenMaterialMoves230
+import SevenMaterialMoves240
+import SevenMaterialMoves250
+import SevenMaterialMoves260
+import SevenMaterialMoves270
+import SevenMaterialMoves280
+import SevenMaterialMoves290
+import SevenMaterialMoves300
+import SevenMaterialMoves310
+import SevenMaterialMoves320
+namespace SquareHex.MixedMoves.Marked.NativeWalls.NativeTransfer.Small.Seven.Material
+open Set Census Census.Geometry Canonical PairSearch KleinFans Template Internal MaterialCloud
+open SquareHex.E01Mass.Centered.Seams SquareHex.E01Mass.Centered.Seams.Packed.Numeric
+noncomputable section
+set_option maxRecDepth 65536
+set_option maxHeartbeats 0
+theorem arithmetic : D.Correct true := by
+  refine ⟨units,?_⟩
+  intro i;fin_cases i
+  exact mv0
+  exact mv1
+  exact mv2
+  exact mv3
+  exact mv4
+  exact mv5
+  exact mv6
+  exact mv7
+  exact mv8
+  exact mv9
+  exact mv10
+  exact mv11
+  exact mv12
+  exact mv13
+  exact mv14
+  exact mv15
+  exact mv16
+  exact mv17
+  exact mv18
+  exact mv19
+  exact mv20
+  exact mv21
+  exact mv22
+  exact mv23
+  exact mv24
+  exact mv25
+  exact mv26
+  exact mv27
+  exact mv28
+  exact mv29
+  exact mv30
+  exact mv31
+  exact mv32
+  exact mv33
+  exact mv34
+  exact mv35
+  exact mv36
+  exact mv37
+  exact mv38
+  exact mv39
+  exact mv40
+  exact mv41
+  exact mv42
+  exact mv43
+  exact mv44
+  exact mv45
+  exact mv46
+  exact mv47
+  exact mv48
+  exact mv49
+  exact mv50
+  exact mv51
+  exact mv52
+  exact mv53
+  exact mv54
+  exact mv55
+  exact mv56
+  exact mv57
+  exact mv58
+  exact mv59
+  exact mv60
+  exact mv61
+  exact mv62
+  exact mv63
+  exact mv64
+  exact mv65
+  exact mv66
+  exact mv67
+  exact mv68
+  exact mv69
+  exact mv70
+  exact mv71
+  exact mv72
+  exact mv73
+  exact mv74
+  exact mv75
+  exact mv76
+  exact mv77
+  exact mv78
+  exact mv79
+  exact mv80
+  exact mv81
+  exact mv82
+  exact mv83
+  exact mv84
+  exact mv85
+  exact mv86
+  exact mv87
+  exact mv88
+  exact mv89
+  exact mv90
+  exact mv91
+  exact mv92
+  exact mv93
+  exact mv94
+  exact mv95
+  exact mv96
+  exact mv97
+  exact mv98
+  exact mv99
+  exact mv100
+  exact mv101
+  exact mv102
+  exact mv103
+  exact mv104
+  exact mv105
+  exact mv106
+  exact mv107
+  exact mv108
+  exact mv109
+  exact mv110
+  exact mv111
+  exact mv112
+  exact mv113
+  exact mv114
+  exact mv115
+  exact mv116
+  exact mv117
+  exact mv118
+  exact mv119
+  exact mv120
+  exact mv121
+  exact mv122
+  exact mv123
+  exact mv124
+  exact mv125
+  exact mv126
+  exact mv127
+  exact mv128
+  exact mv129
+  exact mv130
+  exact mv131
+  exact mv132
+  exact mv133
+  exact mv134
+  exact mv135
+  exact mv136
+  exact mv137
+  exact mv138
+  exact mv139
+  exact mv140
+  exact mv141
+  exact mv142
+  exact mv143
+  exact mv144
+  exact mv145
+  exact mv146
+  exact mv147
+  exact mv148
+  exact mv149
+  exact mv150
+  exact mv151
+  exact mv152
+  exact mv153
+  exact mv154
+  exact mv155
+  exact mv156
+  exact mv157
+  exact mv158
+  exact mv159
+  exact mv160
+  exact mv161
+  exact mv162
+  exact mv163
+  exact mv164
+  exact mv165
+  exact mv166
+  exact mv167
+  exact mv168
+  exact mv169
+  exact mv170
+  exact mv171
+  exact mv172
+  exact mv173
+  exact mv174
+  exact mv175
+  exact mv176
+  exact mv177
+  exact mv178
+  exact mv179
+  exact mv180
+  exact mv181
+  exact mv182
+  exact mv183
+  exact mv184
+  exact mv185
+  exact mv186
+  exact mv187
+  exact mv188
+  exact mv189
+  exact mv190
+  exact mv191
+  exact mv192
+  exact mv193
+  exact mv194
+  exact mv195
+  exact mv196
+  exact mv197
+  exact mv198
+  exact mv199
+  exact mv200
+  exact mv201
+  exact mv202
+  exact mv203
+  exact mv204
+  exact mv205
+  exact mv206
+  exact mv207
+  exact mv208
+  exact mv209
+  exact mv210
+  exact mv211
+  exact mv212
+  exact mv213
+  exact mv214
+  exact mv215
+  exact mv216
+  exact mv217
+  exact mv218
+  exact mv219
+  exact mv220
+  exact mv221
+  exact mv222
+  exact mv223
+  exact mv224
+  exact mv225
+  exact mv226
+  exact mv227
+  exact mv228
+  exact mv229
+  exact mv230
+  exact mv231
+  exact mv232
+  exact mv233
+  exact mv234
+  exact mv235
+  exact mv236
+  exact mv237
+  exact mv238
+  exact mv239
+  exact mv240
+  exact mv241
+  exact mv242
+  exact mv243
+  exact mv244
+  exact mv245
+  exact mv246
+  exact mv247
+  exact mv248
+  exact mv249
+  exact mv250
+  exact mv251
+  exact mv252
+  exact mv253
+  exact mv254
+  exact mv255
+  exact mv256
+  exact mv257
+  exact mv258
+  exact mv259
+  exact mv260
+  exact mv261
+  exact mv262
+  exact mv263
+  exact mv264
+  exact mv265
+  exact mv266
+  exact mv267
+  exact mv268
+  exact mv269
+  exact mv270
+  exact mv271
+  exact mv272
+  exact mv273
+  exact mv274
+  exact mv275
+  exact mv276
+  exact mv277
+  exact mv278
+  exact mv279
+  exact mv280
+  exact mv281
+  exact mv282
+  exact mv283
+  exact mv284
+  exact mv285
+  exact mv286
+  exact mv287
+  exact mv288
+  exact mv289
+  exact mv290
+  exact mv291
+  exact mv292
+  exact mv293
+  exact mv294
+  exact mv295
+  exact mv296
+  exact mv297
+  exact mv298
+  exact mv299
+  exact mv300
+  exact mv301
+  exact mv302
+  exact mv303
+  exact mv304
+  exact mv305
+  exact mv306
+  exact mv307
+  exact mv308
+  exact mv309
+  exact mv310
+  exact mv311
+  exact mv312
+  exact mv313
+  exact mv314
+  exact mv315
+  exact mv316
+  exact mv317
+  exact mv318
+  exact mv319
+  exact mv320
+  exact mv321
+  exact mv322
+  exact mv323
+  exact mv324
+  exact mv325
+  exact mv326
+  exact mv327
+  exact mv328
+  exact mv329
+end
+end SquareHex.MixedMoves.Marked.NativeWalls.NativeTransfer.Small.Seven.Material
+#print axioms SquareHex.MixedMoves.Marked.NativeWalls.NativeTransfer.Small.Seven.Material.arithmetic
