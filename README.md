@@ -4,7 +4,7 @@ This manuscript gives a Lean-verified census for a specified square/hexagon-face
 
 - [Manuscript](paper/manuscript.pdf) and [editable LaTeX](paper/manuscript.tex)
 - [Searchable class index](data/class-keys-971.html) and [CSV](data/class-keys-971.csv)
-- [Lean entry points and reproducibility status](proof/README.md)
+- [Lean source and independent replay](proof/README.md)
 - [Citation metadata](CITATION.cff) and [proposed licenses](LICENSE.md)
 
 ## Two views of the same tiling
@@ -17,6 +17,6 @@ The left image shows a finite patch of the E08 cube-and-prism tiling in the Klei
 
 ## Reproduction
 
-Build the paper from `paper/` with `latexmk -pdf manuscript.tex`. To check this package and the 971-key index, run `python3 -B tools/check-package.py`. That check does not replay the Lean proof.
+Build the paper from `paper/` with `latexmk -pdf manuscript.tex`. To check this package and the 971-key index, run `python3 -B tools/check-package.py`. That check does not replay the Lean proof. To rebuild the bounded proof from source, use the [independent replay guide](proof/README.md).
 
 The [earlier fixed-metric census](https://github.com/gqgs/hyperbolic-honeycomb-census) concerns a different cell inventory and metric.

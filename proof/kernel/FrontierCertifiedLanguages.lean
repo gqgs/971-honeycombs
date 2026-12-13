@@ -1,0 +1,306 @@
+import FrontierLanguageTables
+import FrontierLanguages000
+import FrontierLanguages005
+import FrontierLanguages010
+import FrontierLanguages015
+import FrontierLanguages020
+import FrontierLanguages025
+import FrontierLanguages030
+import FrontierLanguages035
+import FrontierLanguages040
+import FrontierLanguages045
+import FrontierLanguages050
+import FrontierLanguages055
+import FrontierLanguages060
+import FrontierLanguages065
+import FrontierLanguages070
+import FrontierLanguages075
+import FrontierLanguages080
+import FrontierLanguages085
+import FrontierLanguages090
+import FrontierLanguages095
+import FrontierLanguages100
+import FrontierLanguages105
+import FrontierLanguages110
+import FrontierLanguages115
+import FrontierLanguages120
+import FrontierLanguages125
+import FrontierLanguages130
+namespace SquareHex.MixedMoves.Marked.NativeWalls.NativeTransfer.Small.Frontier
+open Set Census Census.Geometry Canonical PairSearch KleinFans Template Internal MaterialCloud
+open SquareHex.E01Mass.Centered.Seams SquareHex.E01Mass.Centered.Seams.Packed.Numeric
+noncomputable section
+set_option maxRecDepth 65536
+set_option maxHeartbeats 0
+theorem language_connected (k : Code) : Connected (language k).T := by
+  fin_cases k
+  exact C000.connected
+  exact C001.connected
+  exact C002.connected
+  exact C003.connected
+  exact C004.connected
+  exact C005.connected
+  exact C006.connected
+  exact C007.connected
+  exact C008.connected
+  exact C009.connected
+  exact C010.connected
+  exact C011.connected
+  exact C012.connected
+  exact C013.connected
+  exact C014.connected
+  exact C015.connected
+  exact C016.connected
+  exact C017.connected
+  exact C018.connected
+  exact C019.connected
+  exact C020.connected
+  exact C021.connected
+  exact C022.connected
+  exact C023.connected
+  exact C024.connected
+  exact C025.connected
+  exact C026.connected
+  exact C027.connected
+  exact C028.connected
+  exact C029.connected
+  exact C030.connected
+  exact C031.connected
+  exact C032.connected
+  exact C033.connected
+  exact C034.connected
+  exact C035.connected
+  exact C036.connected
+  exact C037.connected
+  exact C038.connected
+  exact C039.connected
+  exact C040.connected
+  exact C041.connected
+  exact C042.connected
+  exact C043.connected
+  exact C044.connected
+  exact C045.connected
+  exact C046.connected
+  exact C047.connected
+  exact C048.connected
+  exact C049.connected
+  exact C050.connected
+  exact C051.connected
+  exact C052.connected
+  exact C053.connected
+  exact C054.connected
+  exact C055.connected
+  exact C056.connected
+  exact C057.connected
+  exact C058.connected
+  exact C059.connected
+  exact C060.connected
+  exact C061.connected
+  exact C062.connected
+  exact C063.connected
+  exact C064.connected
+  exact C065.connected
+  exact C066.connected
+  exact C067.connected
+  exact C068.connected
+  exact C069.connected
+  exact C070.connected
+  exact C071.connected
+  exact C072.connected
+  exact C073.connected
+  exact C074.connected
+  exact C075.connected
+  exact C076.connected
+  exact C077.connected
+  exact C078.connected
+  exact C079.connected
+  exact C080.connected
+  exact C081.connected
+  exact C082.connected
+  exact C083.connected
+  exact C084.connected
+  exact C085.connected
+  exact C086.connected
+  exact C087.connected
+  exact C088.connected
+  exact C089.connected
+  exact C090.connected
+  exact C091.connected
+  exact C092.connected
+  exact C093.connected
+  exact C094.connected
+  exact C095.connected
+  exact C096.connected
+  exact C097.connected
+  exact C098.connected
+  exact C099.connected
+  exact C100.connected
+  exact C101.connected
+  exact C102.connected
+  exact C103.connected
+  exact C104.connected
+  exact C105.connected
+  exact C106.connected
+  exact C107.connected
+  exact C108.connected
+  exact C109.connected
+  exact C110.connected
+  exact C111.connected
+  exact C112.connected
+  exact C113.connected
+  exact C114.connected
+  exact C115.connected
+  exact C116.connected
+  exact C117.connected
+  exact C118.connected
+  exact C119.connected
+  exact C120.connected
+  exact C121.connected
+  exact C122.connected
+  exact C123.connected
+  exact C124.connected
+  exact C125.connected
+  exact C126.connected
+  exact C127.connected
+  exact C128.connected
+  exact C129.connected
+  exact C130.connected
+  exact C131.connected
+theorem language_key (k : Code) : Tests.tree.eval (language k).T (language k).mask=k.val := by
+  fin_cases k
+  exact C000.identified
+  exact C001.identified
+  exact C002.identified
+  exact C003.identified
+  exact C004.identified
+  exact C005.identified
+  exact C006.identified
+  exact C007.identified
+  exact C008.identified
+  exact C009.identified
+  exact C010.identified
+  exact C011.identified
+  exact C012.identified
+  exact C013.identified
+  exact C014.identified
+  exact C015.identified
+  exact C016.identified
+  exact C017.identified
+  exact C018.identified
+  exact C019.identified
+  exact C020.identified
+  exact C021.identified
+  exact C022.identified
+  exact C023.identified
+  exact C024.identified
+  exact C025.identified
+  exact C026.identified
+  exact C027.identified
+  exact C028.identified
+  exact C029.identified
+  exact C030.identified
+  exact C031.identified
+  exact C032.identified
+  exact C033.identified
+  exact C034.identified
+  exact C035.identified
+  exact C036.identified
+  exact C037.identified
+  exact C038.identified
+  exact C039.identified
+  exact C040.identified
+  exact C041.identified
+  exact C042.identified
+  exact C043.identified
+  exact C044.identified
+  exact C045.identified
+  exact C046.identified
+  exact C047.identified
+  exact C048.identified
+  exact C049.identified
+  exact C050.identified
+  exact C051.identified
+  exact C052.identified
+  exact C053.identified
+  exact C054.identified
+  exact C055.identified
+  exact C056.identified
+  exact C057.identified
+  exact C058.identified
+  exact C059.identified
+  exact C060.identified
+  exact C061.identified
+  exact C062.identified
+  exact C063.identified
+  exact C064.identified
+  exact C065.identified
+  exact C066.identified
+  exact C067.identified
+  exact C068.identified
+  exact C069.identified
+  exact C070.identified
+  exact C071.identified
+  exact C072.identified
+  exact C073.identified
+  exact C074.identified
+  exact C075.identified
+  exact C076.identified
+  exact C077.identified
+  exact C078.identified
+  exact C079.identified
+  exact C080.identified
+  exact C081.identified
+  exact C082.identified
+  exact C083.identified
+  exact C084.identified
+  exact C085.identified
+  exact C086.identified
+  exact C087.identified
+  exact C088.identified
+  exact C089.identified
+  exact C090.identified
+  exact C091.identified
+  exact C092.identified
+  exact C093.identified
+  exact C094.identified
+  exact C095.identified
+  exact C096.identified
+  exact C097.identified
+  exact C098.identified
+  exact C099.identified
+  exact C100.identified
+  exact C101.identified
+  exact C102.identified
+  exact C103.identified
+  exact C104.identified
+  exact C105.identified
+  exact C106.identified
+  exact C107.identified
+  exact C108.identified
+  exact C109.identified
+  exact C110.identified
+  exact C111.identified
+  exact C112.identified
+  exact C113.identified
+  exact C114.identified
+  exact C115.identified
+  exact C116.identified
+  exact C117.identified
+  exact C118.identified
+  exact C119.identified
+  exact C120.identified
+  exact C121.identified
+  exact C122.identified
+  exact C123.identified
+  exact C124.identified
+  exact C125.identified
+  exact C126.identified
+  exact C127.identified
+  exact C128.identified
+  exact C129.identified
+  exact C130.identified
+  exact C131.identified
+end
+end SquareHex.MixedMoves.Marked.NativeWalls.NativeTransfer.Small.Frontier
+#print axioms SquareHex.MixedMoves.Marked.NativeWalls.NativeTransfer.Small.Frontier.language_connected
+#print axioms SquareHex.MixedMoves.Marked.NativeWalls.NativeTransfer.Small.Frontier.language_key

@@ -1,0 +1,839 @@
+{
+  "lean": "Lean (version 4.24.0, x86_64-unknown-linux-gnu, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)",
+  "top": "TwinHistoricalCensus",
+  "modules": {
+    "NativeDisjointPieceAssembly": [
+      "8db5349de20f58198c236ba5b794c0db8fbfd6ef0745311532034695839b2106",
+      "8edf05b2fed80bbcc08d871abc3f38effa4e8f01bc419d4fcfa6e39cb57f9224"
+    ],
+    "NativeFacetFingerprint": [
+      "cc376dd288c5cb60386801b033ee2b8131587131506775c14bd5e72ce682c78f",
+      "73cfd000b8f88cf252cb1bea1a85f2d00bb35f6af2c7f5721d6b0df1cdcfe055"
+    ],
+    "NativeFacetProductChart": [
+      "3162c173d83f634d37cfcdbb32f9995d87e4b316378d5eaf5d209f5bbbecc82d",
+      "b3a3f09012b52550f06c8d83826132c24c12143e02cfbdec56d1bfd64ab92f7c"
+    ],
+    "NativeIndependentSelections": [
+      "38567c76d9f7846893f8738b7c235b45fe93f3a8b0d2a14480d429827be84e65",
+      "41c100c74da6e109ea6fe56b2051271362ac96fa43e7d7ce8c26421328186cbf"
+    ],
+    "NativeMinimumFlagStates": [
+      "d30dd6a47f61335a10571291057f59e1568870e9ecf04f707c2e076fbee04fc3",
+      "bf8ab0b6a6508077e297cbda5737de9e926be04046db854a9270ab02f2919df9"
+    ],
+    "TwinBound137x137C0": [
+      "84ea8c9682ce54cdf9b5c68cca370b1e789b62d1132ca84de82dc485ef806fd6",
+      "3a748a4563d3ab5f76f1ec6327d35ac5620caf53031c94964109dcf2845c9340"
+    ],
+    "TwinBound137x137C1": [
+      "38313d1d10d329e4b7714de3dca9e27b7a47f60dac1189301e12b1bb8f691700",
+      "737bd53a8658454294a9716a6bbd10ba7a346b79bce39ff6755cb739fff9c89c"
+    ],
+    "TwinBound137x137C2": [
+      "450ca1c59d8ffbdcba3337e9b000f4398e8f81073ff8860374043f1eaa4d12a8",
+      "db07af0ce13f8f82f910b464ae3652cae96f321d45e1e0d6d01e94718af36e54"
+    ],
+    "TwinBound137x139C0": [
+      "d94f7fccb81ef62c89885b52698afac664f0ab0928f8c56e51114e5b99711199",
+      "57241082495087645762e07b37d158c0578f17535285f1377500f1ab4173a547"
+    ],
+    "TwinBound137x139C1": [
+      "4f492ac9cd4927e6778a50771c9f088a276918dce69660b5027f09d255e195c7",
+      "91659abe7af8611724af1fe13edc9d6083719e6246e484d25ac768cf35fb2046"
+    ],
+    "TwinBound139x139C0": [
+      "e26f420efcfe1a1b1334e778cb59e5628d939ea4a695085800f9eb98db69ce47",
+      "42bd193064bba49e28cf665642059d25d9fc1fd0a597d4b790781b7cf2ec1707"
+    ],
+    "TwinBound139x139C1": [
+      "43e022dd0274df3bf2e4fb509b5a4715af1aeb2eae6dd2d63842318c267bb9a5",
+      "0d5f1cabc1199f3cbd5a1c7db253338790b1c532d6da714734523f464734d8ab"
+    ],
+    "TwinBound139x139C2": [
+      "05b0b3d1ca0763c03fe2234c700cab177b91d02c9e9157f028fa74c8757ff62e",
+      "41e59cde8b2ac103ff81faa935c0141cd8e6d61611f3b1789abf29d2e105cf03"
+    ],
+    "TwinCanonicalKeys": [
+      "cfe8d2936e002b495c08d059b214b2b9f88f037c275417961a86db6ddcb18dd7",
+      "cdb5d0f78e4fc7b0402c414e9d8d656d936aad8ea93e56e914eb0eff1981ab21"
+    ],
+    "TwinCompleteBits": [
+      "2e5701830c81961538e368b343f4c6e54ee1235fba8fb9aee0b669f3f2a34840",
+      "a01b92003f14d71598d867eb61355504add34961bd8087f10eccdeb9426a2012"
+    ],
+    "TwinExactBank137": [
+      "a0882a37a764008d96bf6b162f4b5788112165f580d792fc598f058f3f0849a0",
+      "e88587ecade3b4a6c9c6f12e755f880732c3735de79a8ed3975be52836f45f16"
+    ],
+    "TwinExactBank139": [
+      "b9485f689a9e880950a5e788352c995268d60372b1446e71440bd06af0495f1b",
+      "0c590d8dcdd0d49a828958783fee6449f712e53d03ba57e28e3b5aa7bb4de92d"
+    ],
+    "TwinHistoricalCensus": [
+      "53814a18fff2a9f573972e2372ad958e8b3b7f6e4fd44359ef65aa6a2609d7e1",
+      "0adf7b8bda8318a3e618ab23b94420ce50a55b42f190361947fcf77751fcedc1"
+    ],
+    "TwinJointLabels": [
+      "546bc27958d20010205bc01d5bcde2dbd456d843b46f2ab1c6b88e877f0ab349",
+      "b5a03ddb91f8ff1954c1c3c76b289d6b2d238a1fcd9bec0b31312d6775e7d9b6"
+    ],
+    "TwinMaterialBook": [
+      "a96b0bf8fe07fe9bd124c05188f96da80b65799ec545ee64d34f7ddbf40eb4f9",
+      "9d626c3b9ed3156c2c88f41352dd7ced97756f9a1b8f9ac48dbcba171b3453a5"
+    ],
+    "TwinMaterialChecks": [
+      "81b209ca057f9265f543ca472d48a55e8043fbc6d2af89933066b66db76b87dc",
+      "01a935b733cb09fecd04467b2d4abea6cc63a596a4bf2caaa9733f6b2b413375"
+    ],
+    "TwinMaterialData": [
+      "c3622e6fa3a1368cb38bb68466133aa006fd2f8e8cee7bc036cd651193c4f812",
+      "91a366d0986326d8c29bfdef11915cd8294d6f113e03eb66ec8a394ced9556e4"
+    ],
+    "TwinMaterialMoves000": [
+      "d07984d717694aeeef217f3e7c6e09f9e3fb7817f94a340c835e8f5481c9b096",
+      "15bda844326d16560d49785f6c66b123b7f80f9a94eaa7418327fc62ed357d19"
+    ],
+    "TwinMaterialMoves010": [
+      "367c2bce050798e3377256d983f0ecc10430b68f896e3d44a2ab0ca8faeb1d82",
+      "ac9c564fc630775b37ca9a6a1271867d26cf6e2bab936a1ca6aa5ac90e16686d"
+    ],
+    "TwinMaterialMoves020": [
+      "04be050679abe368902124754b6a1f493282649e66f985530db6583ab01b024e",
+      "1c421c5c0c2c47e2abaafdf5510d7cf533319edcc0be95f3134c3fd1a2e25087"
+    ],
+    "TwinMaterialMoves030": [
+      "d145c35bb425be9744b3784ae9b87b7fbb6100dbff2c97a0ca782cc3bb628e87",
+      "7fe9a119519cccd318006e10c72854a0ea60457ec850d5f22103dd777505eedf"
+    ],
+    "TwinMaterialMoves040": [
+      "80b29c35176756c347993c662e79f31c17a4bbbfe20b90c61774733aca1ee1ff",
+      "35d1608c11aeb721d3d10936ffaf3c9f4c25e906b2f1132c5497708001c58047"
+    ],
+    "TwinMaterialMoves050": [
+      "70c23dbc402e41535098460986a36d0a064d2c05202082e14842f7713e2168ef",
+      "15cf3eed58fe074cfba04f16d288014aea0446d69080122fee8d07520722dbc7"
+    ],
+    "TwinMaterialMoves060": [
+      "b2bb5853a494dcee94549c1f365a866b57a21903cfbff6cba4ac5a35c08c38bb",
+      "384367073633378ed1d45326c0a1515b45d3b0872da2ad1a279b02645c15634e"
+    ],
+    "TwinMaterialMoves070": [
+      "2c0c113c0b29701ba543943dbbc89f348a40a04a2f1cf5108ea66cedb0173721",
+      "a84fa8132ee289187f9a5b0395dc066c7fb2d6092abeb832222db4830f057e00"
+    ],
+    "TwinMaterialPoints": [
+      "ab7a4b04dd6dfb598c7a1a13424481e050ea357a097bc841326793a3a8f5b7df",
+      "c749c5634af038a73ad45e1009eeb7564f2fb728efe70b23b015c1c097718763"
+    ],
+    "TwinMaterialSites00": [
+      "b231e65b51ad9f6d84b498082d491c22c25ab101d9d4a3bbd72b34393f4c80da",
+      "196131038f186f662a7d26f1a3e947569445504713916d6d57b43c8ab2621a14"
+    ],
+    "TwinMaterialSites04": [
+      "aa513e06dd6bce174ea763daf6e59aff51f067a7b252d13ae5c1006037093610",
+      "64be44cfde20ed68232995ffec54f2b0326c25b31677fad0942fc63882b7d441"
+    ],
+    "TwinMaterialSites08": [
+      "88550be6ef114737e52f72410971401bc64587ddab2dc474885168d52c99adcf",
+      "cc7bbfe9fabb986305788ec70c133d9c784b4fd06f52b88db2c652d941d15280"
+    ],
+    "TwinMaterialSites12": [
+      "b283cb92c846e717ba5b4b22a845922bb1ea96c558606b7fbcb47102dbf5b0f5",
+      "778c39c89ee0f73f609700dc11f00578e4045c9ad17e17a108dc185e63028802"
+    ],
+    "TwinMaterialSites16": [
+      "eb70a8b3a365b83daf903d495f7b5eed78d78f2514ffa35755761c8333cbfc03",
+      "27660e8189109350fe4c9522828ed59d45a5d6607ca43284749e88f7a3e7097f"
+    ],
+    "TwinMinimal137": [
+      "3a1a94f8e1151c70b4761fe44f9e5a0fdc50a84ffef4b4086132a65fa8dac9a4",
+      "7b298ee542f7792210e447a35b50cb351f8235604c68fbad6244c0ba0e4492a0"
+    ],
+    "TwinMinimal139": [
+      "8686c600a5e7cd39c65a6aeae2429f1a2f21097ccec217ee50b8712a4288d6e4",
+      "ab6a15a1664967ecdc86eb3452b642d0cda695aabc260701a6e16605f4db6622"
+    ],
+    "TwinNativeGeometry": [
+      "ce807a57e84b5cc8ef16b1df2fa40ecdb49814794c714146997a724558fb0580",
+      "62b72cb04da5293eb4c8bdb55a604724cb770fd9e616fa71e823a04596e2d1a0"
+    ],
+    "TwinNativeQuotients": [
+      "a494af0faaad01e3eb1053fde0bb34465b2be1c41a5df3c808cccee33dce8900",
+      "789331cee2d90a52a75467494034f529ac40ce0e91f7ae821490af02f0e3ffd8"
+    ],
+    "TwinNineOld": [
+      "d0ddfbbda38292b54011a14c1ba2c0d7ee1184af2d05fa9e3ac41e20c3e37abd",
+      "308aa1b23601729b2b3ad71831a849c539600d4c908e91ec7d2f21c54a1267dd"
+    ],
+    "TwinOrbitBounds": [
+      "05709ad8e77879edb250db3a5ba48db6bdb8cd442b31beadc66d9b8fd06d13d3",
+      "6a39496093b4f3790784dce5fea41804ee03a8290f5e3dd9d00fec4f59ebda13"
+    ],
+    "TwinPalette": [
+      "d432452b6cd2abb598db2f86dfe7c5820072c9f287da2ab3af6d2b42300f8c42",
+      "6d2a340b510df30346aa3981fe9edeee7dc580747443d08ea3096bdf9df1cb67"
+    ],
+    "TwinPositive": [
+      "6bd79b04efc710116cec508698e83f1fa56e40f0a340bdb4a56601b661ddc619",
+      "85d376e30f603afef6e9d586e404ed1d4a077da10eb5e4be792445653e43bd9b"
+    ],
+    "TwinPreviousCensus": [
+      "6d48aa4f92794b01d0b257749cc6bdf7a26caf61a5ec95a56a372f2332a4beb6",
+      "e58059b1faa1ae045eb92183a55786f71b503e0278a598fa0e2d22fd35f6baa2"
+    ],
+    "TwinProduct137x137": [
+      "4d5fd903f6b22c0abdfac91159d76b4160c935a99efc85afd3c26dbd1cd9036e",
+      "f556743f749acc4f7a1988fd0439715100fcec396123c167d24106c51ae0d653"
+    ],
+    "TwinProduct137x137C0": [
+      "340c3cf719059f1a952444ff78122638bcb98c8b9a7b482d407ffc5e3929e79a",
+      "d5f41dc2975c80b4a310f0e799733998afb8da9d4dbda2ab1dd59f39e2acc07f"
+    ],
+    "TwinProduct137x137C1": [
+      "9b1a720275276469242ae5ee28c6ed974719edee59fd7c210fe33c7a48c5ace2",
+      "d79fadf7434271953bf396d5ab6a5285071fc84b7dded58916b97027a1ec0264"
+    ],
+    "TwinProduct137x137C2": [
+      "fdd5d9d5f0f6f88c221dc8c7878a38108e128288a8734e4773141d4950fbc17a",
+      "cfd8455c1288fa43165d19616866f19d1078ba36acbde39b83fe0a149f954f94"
+    ],
+    "TwinProduct137x137Physical": [
+      "26b4ce8d4ed3848783d1ea2a2e7165acc8ba57931a170ba0027fd5d4bd00805d",
+      "dc91f1c37db606faf4fb78062e3da3a9a8f21e4ce3c3dac225524b728277cbd7"
+    ],
+    "TwinProduct137x139": [
+      "f872607ec921a479eae09ef066201fb3bda6e03aa9c83c552cf2c5f98d45aee2",
+      "3d3ee1ea1d6bdca03516b1f6e43f91e9350e5aa36505dec0256bbe069f0cba5f"
+    ],
+    "TwinProduct137x139C0": [
+      "874f3d45a9c6086dc43ce3be4e8d7c4dbcb6758676d8be0c8930520bb806f2c3",
+      "9ab24f9e0437a1baf029cf4e9d07c72c68c4c93a10a0c283e21cb43d282b508f"
+    ],
+    "TwinProduct137x139C1": [
+      "905fdf41d3abb485a29f710a80c4192b2f32c1389d80ae62e12b9a001a98f338",
+      "0e2ec5dad8d69bd444f347c2004909b796ecbf49f2c5523646c4b0c46bf7093a"
+    ],
+    "TwinProduct137x139Physical": [
+      "b281803b94aa8ada83e1d7ab43a09a1767bff467cbecacdd75c3c7fef68c8d67",
+      "c19a628842c6f1bb32d71a26ed401694e738c63243ab667ffa27b25600aab13e"
+    ],
+    "TwinProduct139x139": [
+      "70e1caae245a359f50950d3cc03c6bbc3bd48a17beff2ee3e81938d11b9880a9",
+      "ec84bff8d4d2a45ab8c250606273b001855c084cdc4f9c4931d232e83bfac1aa"
+    ],
+    "TwinProduct139x139C0": [
+      "3527a78d02d3965dcad0c865e9e25f3fadeb022c64ba992d2affe875a8512542",
+      "e4b1f15f8332b079f16fe9282e287729b8185f8cc25cefd0186fa4c286e95d28"
+    ],
+    "TwinProduct139x139C1": [
+      "3fbcdcb046ec9887f153816d12865f86df6b0857fe80a79dd632802594d844a7",
+      "7cde6ffb41828ad0953667cdb0d67a7be6bc36aca838ca76de881529e12bd62c"
+    ],
+    "TwinProduct139x139C2": [
+      "66938e55153c455a2884fd112feaa5eb8904e045abc3061a68c2d15e7b710eeb",
+      "fcc378164e598acba9ad317337dfef5dc9aea6fdcd45d2591d6bc2fa8c0a8ec7"
+    ],
+    "TwinProduct139x139Physical": [
+      "c38f55a65b6bd264ebde6a6393a2f095214b054885b841f3ab27c7cd3475f3c2",
+      "b683517b5f7094c28f2a28fdce01ff163cb1d8799af95f5cc986734154e47deb"
+    ],
+    "TwinRow137Geometry": [
+      "39057e79f4b7cfd05b2a7fbb9897d164c882e972f683ad1365b3f5ece6b763e5",
+      "52759a9b68537a736f2f926d9dcb3cbbd749a516a7e456e02be305f1ffe5f0d2"
+    ],
+    "TwinRow137Seed": [
+      "23f4c64d9912fae51134b504a6480432c1290ceaf76cbfd008e8ae5cc4dbf21a",
+      "64e2848964a438fbb2df2538161d55875add69de61191f42122d78bde73bab7e"
+    ],
+    "TwinRow139Geometry": [
+      "0382b909f925f6b81a15f5785eb1194803ab006e27d1ba6c411810c771e2a24c",
+      "cf5ee515bbc637a797cd2b0f0ad808154dd84d064f66ca246d582789ba3cc46a"
+    ],
+    "TwinRow139Seed": [
+      "5ce9ff329dd5a97c7617e4e9d5de7874c5f34f97e93f4e37377898403e51e2fb",
+      "ee4b252a7625dc8677bdeab1e550b6c70cbadaaabf25ab2af0adc66a75a9ef06"
+    ],
+    "TwinSharedIndex": [
+      "6029e3a6f332de276a49a8ed61bc17e79355de95797983a103b8efbbda78274c",
+      "e17244a0c83b03d023459111d35e4b5552cb2eb5b2a3e7890e70f8a0273c9603"
+    ],
+    "TwinSharedOld0": [
+      "eb2586dbee4f97edf69a9d63b1a457e687291a0de715063cf7dcf7d6fd8ae919",
+      "33960cd27ed720898776ef6973b529af106487feca7902a9528f17cdbd89b35d"
+    ],
+    "TwinSharedOld1": [
+      "493fef1b69059dc5852ef1d1c789c6f626cb1dc423f6051bba1289c9268dde44",
+      "93ea5a39268d9482aede22f52fe9a927bd6dfb239c14f544c510119b5ef1e925"
+    ],
+    "TwinSharedOld2": [
+      "4c9d0716971db7dfcafa4b05f7acd36650f2078b97f18f2a26561287e381460e",
+      "2ad411f478b33ce24cd1dfcf0b4af9789db4d6d6a2489311a83137c4c4b7ac0d"
+    ],
+    "TwinSharedOld3": [
+      "d1de0f7cff1c86a669a77642f6e5212a983948b05f36481518fd79956f2ca7c2",
+      "882deb4f4e2a2491ff992b765a47a8debc0b39a7ed3125a40ec3120707ef0eb4"
+    ],
+    "TwinSharedOld4": [
+      "f1a9ebd9a41d174342cd4543dfbc160d1d77ca5d509f35e6c63d790500859829",
+      "a60b12b4e2dda3b62589c475dc8830e481d82e720bfaec46ad7b16db650f3ae3"
+    ],
+    "TwinSharedOld5": [
+      "34dffef39bab02cc6a6b259ac6eda67b1acdf741510a83a7c8c7322482e9a4d6",
+      "86cc9904f986f952e903f5d1d7b3debfa216a86d664d3a6db455c15dd556c0f6"
+    ],
+    "TwinSharedOld6": [
+      "0473167238f14477e230d9a46049b748836413b037080d5274a62bcaa336003a",
+      "05736ac2de62feefb63743f674897fb0eaae5d45eee9587723a1a540953f685b"
+    ],
+    "TwinSharedOld7": [
+      "f6357849433bb1536a51807278ff65305e5e275a0fb27e91677bd7208f897efe",
+      "7e61dc3f3dbc0987b86efbb5748b2f7af7843f71a50abfe601300267bf6c9593"
+    ],
+    "TwinSharedOld8": [
+      "4810ad087fe18d05423b41ea95ca08f6c35b4d766c90dc1814fed5c24a9506a4",
+      "0c3ab246a54072a24a1bf9c01166055f5d425364e25731e817d0a2aeb2a25640"
+    ]
+  },
+  "external": {
+    "E08MaterialFields": "edeb58d6fa89e3c315aaa46c7c4292d8e9b8045e5ab8eb31326d68415a0bd24a",
+    "E08Row12Census": "3e2cdf754167084f2b1fd94407de5a7679a188ca9a470c99151ac52f26d98a09",
+    "FrontierPaletteLaw": "8f25bec4e6eb140cc795214473ffad3f7578e9198408d02006632446cc8bfc48",
+    "MarkedNativeEvidence": "9b8dc420b2e6533052019b6dc5b5092eaaac27621c4dcf76ec5fa18e527c6883",
+    "MixedBatch73M0S08": "262e31f64fc722e535e1e0c5ab4d7d56fb1b86f56c0fb1df24af36789b4a09c0",
+    "NativeBankSingletonCompletion": "3336e5b7db867f401affcfe589a984d255a45ac8bb4668e4b5d46baca7438a58",
+    "NativeComponentAssembly": "2f5f2de1a01aa7b5732fd1cd0b6e067316614a8051d4d4180ec9f6272e295592",
+    "NativeFlagLanguageComparison": "199a63405b4630cc302351c9059f4ba086dd2f68f091460894e9ee9974dca675",
+    "NativeRankZeroEdgeMirror": "3ff8a91cf204ee18b1bf75d9cc71c2ea885e441e81d6f9341a744b7e311d8a29"
+  },
+  "conclusions": {
+    "SquareHex.MixedMoves.Marked.NativeWalls.NativeTransfer.Small.Frontier.Certificates.Chart.exact": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SquareHex.MixedMoves.Marked.NativeWalls.NativeTransfer.Small.Frontier.Certificates.fingerprint_eq": [
+      "propext"
+    ],
+    "SquareHex.MixedMoves.Marked.NativeWalls.NativeTransfer.Small.Frontier.Certificates.min_size": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SquareHex.MixedMoves.Marked.NativeWalls.NativeTransfer.Small.Frontier.Certificates.minimal_of_root": [
+      "Quot.sound",
+      "propext"
+    ],
+    "SquareHex.MixedMoves.Marked.NativeWalls.NativeTransfer.Small.Frontier.Certificates.no_nontrivial_lift": [
+      "Quot.sound"
+    ],
+    "SquareHex.MixedMoves.Marked.NativeWalls.NativeTransfer.Small.Frontier.Certificates.physical_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SquareHex.MixedMoves.Marked.NativeWalls.NativeTransfer.Small.Frontier.Certificates.root_cases": [
+      "Quot.sound",
+      "propext"
+    ],
+    "SquareHex.MixedMoves.Marked.NativeWalls.NativeTransfer.Small.Frontier.Eight.Twins.Additional.arithmetic": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SquareHex.MixedMoves.Marked.NativeWalls.NativeTransfer.Small.Frontier.Eight.Twins.Additional.closure": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SquareHex.MixedMoves.Marked.NativeWalls.NativeTransfer.Small.Frontier.Eight.Twins.Additional.sections": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SquareHex.MixedMoves.Marked.NativeWalls.NativeTransfer.Small.Frontier.Eight.Twins.Additional.spheres": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SquareHex.MixedMoves.Marked.NativeWalls.NativeTransfer.Small.Frontier.Eight.Twins.B137x137C0.sound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SquareHex.MixedMoves.Marked.NativeWalls.NativeTransfer.Small.Frontier.Eight.Twins.B137x137C1.sound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SquareHex.MixedMoves.Marked.NativeWalls.NativeTransfer.Small.Frontier.Eight.Twins.B137x137C2.sound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SquareHex.MixedMoves.Marked.NativeWalls.NativeTransfer.Small.Frontier.Eight.Twins.B137x139C0.sound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SquareHex.MixedMoves.Marked.NativeWalls.NativeTransfer.Small.Frontier.Eight.Twins.B137x139C1.sound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SquareHex.MixedMoves.Marked.NativeWalls.NativeTransfer.Small.Frontier.Eight.Twins.B139x139C0.sound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SquareHex.MixedMoves.Marked.NativeWalls.NativeTransfer.Small.Frontier.Eight.Twins.B139x139C1.sound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SquareHex.MixedMoves.Marked.NativeWalls.NativeTransfer.Small.Frontier.Eight.Twins.B139x139C2.sound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SquareHex.MixedMoves.Marked.NativeWalls.NativeTransfer.Small.Frontier.Eight.Twins.Joined.census_2237": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SquareHex.MixedMoves.Marked.NativeWalls.NativeTransfer.Small.Frontier.Eight.Twins.Joined.census_8209": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SquareHex.MixedMoves.Marked.NativeWalls.NativeTransfer.Small.Frontier.Eight.Twins.Joined.convert_inj": [
+      "Quot.sound",
+      "propext"
+    ],
+    "SquareHex.MixedMoves.Marked.NativeWalls.NativeTransfer.Small.Frontier.Eight.Twins.Joined.correspondence": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SquareHex.MixedMoves.Marked.NativeWalls.NativeTransfer.Small.Frontier.Eight.Twins.Joined.inverse_fresh": [
+      "Quot.sound",
+      "propext"
+    ],
+    "SquareHex.MixedMoves.Marked.NativeWalls.NativeTransfer.Small.Frontier.Eight.Twins.M137.notRow12": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SquareHex.MixedMoves.Marked.NativeWalls.NativeTransfer.Small.Frontier.Eight.Twins.M137.separated": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SquareHex.MixedMoves.Marked.NativeWalls.NativeTransfer.Small.Frontier.Eight.Twins.M137.tooSmall": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SquareHex.MixedMoves.Marked.NativeWalls.NativeTransfer.Small.Frontier.Eight.Twins.M139.notRow12": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SquareHex.MixedMoves.Marked.NativeWalls.NativeTransfer.Small.Frontier.Eight.Twins.M139.separated": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SquareHex.MixedMoves.Marked.NativeWalls.NativeTransfer.Small.Frontier.Eight.Twins.M139.tooSmall": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SquareHex.MixedMoves.Marked.NativeWalls.NativeTransfer.Small.Frontier.Eight.Twins.Old0.reader": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SquareHex.MixedMoves.Marked.NativeWalls.NativeTransfer.Small.Frontier.Eight.Twins.Old1.reader": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SquareHex.MixedMoves.Marked.NativeWalls.NativeTransfer.Small.Frontier.Eight.Twins.Old2.reader": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SquareHex.MixedMoves.Marked.NativeWalls.NativeTransfer.Small.Frontier.Eight.Twins.Old3.reader": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SquareHex.MixedMoves.Marked.NativeWalls.NativeTransfer.Small.Frontier.Eight.Twins.Old4.reader": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SquareHex.MixedMoves.Marked.NativeWalls.NativeTransfer.Small.Frontier.Eight.Twins.Old5.reader": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SquareHex.MixedMoves.Marked.NativeWalls.NativeTransfer.Small.Frontier.Eight.Twins.Old6.reader": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SquareHex.MixedMoves.Marked.NativeWalls.NativeTransfer.Small.Frontier.Eight.Twins.Old7.reader": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SquareHex.MixedMoves.Marked.NativeWalls.NativeTransfer.Small.Frontier.Eight.Twins.Old8.reader": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SquareHex.MixedMoves.Marked.NativeWalls.NativeTransfer.Small.Frontier.Eight.Twins.P137x137.C0.chart": [
+      "propext"
+    ],
+    "SquareHex.MixedMoves.Marked.NativeWalls.NativeTransfer.Small.Frontier.Eight.Twins.P137x137.C1.chart": [
+      "propext"
+    ],
+    "SquareHex.MixedMoves.Marked.NativeWalls.NativeTransfer.Small.Frontier.Eight.Twins.P137x137.C2.chart": [
+      "propext"
+    ],
+    "SquareHex.MixedMoves.Marked.NativeWalls.NativeTransfer.Small.Frontier.Eight.Twins.P137x137.checks": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SquareHex.MixedMoves.Marked.NativeWalls.NativeTransfer.Small.Frontier.Eight.Twins.P137x137.fixed": [
+      "propext"
+    ],
+    "SquareHex.MixedMoves.Marked.NativeWalls.NativeTransfer.Small.Frontier.Eight.Twins.P137x137.full": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SquareHex.MixedMoves.Marked.NativeWalls.NativeTransfer.Small.Frontier.Eight.Twins.P137x137.proper": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SquareHex.MixedMoves.Marked.NativeWalls.NativeTransfer.Small.Frontier.Eight.Twins.P137x139.C0.chart": [
+      "propext"
+    ],
+    "SquareHex.MixedMoves.Marked.NativeWalls.NativeTransfer.Small.Frontier.Eight.Twins.P137x139.C1.chart": [
+      "propext"
+    ],
+    "SquareHex.MixedMoves.Marked.NativeWalls.NativeTransfer.Small.Frontier.Eight.Twins.P137x139.checks": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SquareHex.MixedMoves.Marked.NativeWalls.NativeTransfer.Small.Frontier.Eight.Twins.P137x139.fixed": [
+      "propext"
+    ],
+    "SquareHex.MixedMoves.Marked.NativeWalls.NativeTransfer.Small.Frontier.Eight.Twins.P137x139.full": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SquareHex.MixedMoves.Marked.NativeWalls.NativeTransfer.Small.Frontier.Eight.Twins.P137x139.proper": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SquareHex.MixedMoves.Marked.NativeWalls.NativeTransfer.Small.Frontier.Eight.Twins.P139x139.C0.chart": [
+      "propext"
+    ],
+    "SquareHex.MixedMoves.Marked.NativeWalls.NativeTransfer.Small.Frontier.Eight.Twins.P139x139.C1.chart": [
+      "propext"
+    ],
+    "SquareHex.MixedMoves.Marked.NativeWalls.NativeTransfer.Small.Frontier.Eight.Twins.P139x139.C2.chart": [
+      "propext"
+    ],
+    "SquareHex.MixedMoves.Marked.NativeWalls.NativeTransfer.Small.Frontier.Eight.Twins.P139x139.checks": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SquareHex.MixedMoves.Marked.NativeWalls.NativeTransfer.Small.Frontier.Eight.Twins.P139x139.fixed": [
+      "propext"
+    ],
+    "SquareHex.MixedMoves.Marked.NativeWalls.NativeTransfer.Small.Frontier.Eight.Twins.P139x139.full": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SquareHex.MixedMoves.Marked.NativeWalls.NativeTransfer.Small.Frontier.Eight.Twins.P139x139.proper": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SquareHex.MixedMoves.Marked.NativeWalls.NativeTransfer.Small.Frontier.Eight.Twins.Palette88.law": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SquareHex.MixedMoves.Marked.NativeWalls.NativeTransfer.Small.Frontier.Eight.Twins.R137.Bank.all_masks": [
+      "propext"
+    ],
+    "SquareHex.MixedMoves.Marked.NativeWalls.NativeTransfer.Small.Frontier.Eight.Twins.R137.Bank.complete": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SquareHex.MixedMoves.Marked.NativeWalls.NativeTransfer.Small.Frontier.Eight.Twins.R137.Bank.exactCover": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SquareHex.MixedMoves.Marked.NativeWalls.NativeTransfer.Small.Frontier.Eight.Twins.R137.Bank.word_order": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SquareHex.MixedMoves.Marked.NativeWalls.NativeTransfer.Small.Frontier.Eight.Twins.R137.achiral": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SquareHex.MixedMoves.Marked.NativeWalls.NativeTransfer.Small.Frontier.Eight.Twins.R137.arbitrary": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SquareHex.MixedMoves.Marked.NativeWalls.NativeTransfer.Small.Frontier.Eight.Twins.R137.compatible": [
+      "Quot.sound",
+      "propext"
+    ],
+    "SquareHex.MixedMoves.Marked.NativeWalls.NativeTransfer.Small.Frontier.Eight.Twins.R137.correct_i": [
+      "Quot.sound",
+      "propext"
+    ],
+    "SquareHex.MixedMoves.Marked.NativeWalls.NativeTransfer.Small.Frontier.Eight.Twins.R137.geometry": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SquareHex.MixedMoves.Marked.NativeWalls.NativeTransfer.Small.Frontier.Eight.Twins.R137.ownership": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SquareHex.MixedMoves.Marked.NativeWalls.NativeTransfer.Small.Frontier.Eight.Twins.R137.physical": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SquareHex.MixedMoves.Marked.NativeWalls.NativeTransfer.Small.Frontier.Eight.Twins.R137.recover": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SquareHex.MixedMoves.Marked.NativeWalls.NativeTransfer.Small.Frontier.Eight.Twins.R137.sections": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SquareHex.MixedMoves.Marked.NativeWalls.NativeTransfer.Small.Frontier.Eight.Twins.R137.seedBind": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SquareHex.MixedMoves.Marked.NativeWalls.NativeTransfer.Small.Frontier.Eight.Twins.R137.table_eq": [
+      "Quot.sound",
+      "propext"
+    ],
+    "SquareHex.MixedMoves.Marked.NativeWalls.NativeTransfer.Small.Frontier.Eight.Twins.R139.Bank.all_masks": [
+      "propext"
+    ],
+    "SquareHex.MixedMoves.Marked.NativeWalls.NativeTransfer.Small.Frontier.Eight.Twins.R139.Bank.complete": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SquareHex.MixedMoves.Marked.NativeWalls.NativeTransfer.Small.Frontier.Eight.Twins.R139.Bank.exactCover": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SquareHex.MixedMoves.Marked.NativeWalls.NativeTransfer.Small.Frontier.Eight.Twins.R139.Bank.word_order": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SquareHex.MixedMoves.Marked.NativeWalls.NativeTransfer.Small.Frontier.Eight.Twins.R139.achiral": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SquareHex.MixedMoves.Marked.NativeWalls.NativeTransfer.Small.Frontier.Eight.Twins.R139.arbitrary": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SquareHex.MixedMoves.Marked.NativeWalls.NativeTransfer.Small.Frontier.Eight.Twins.R139.compatible": [
+      "Quot.sound",
+      "propext"
+    ],
+    "SquareHex.MixedMoves.Marked.NativeWalls.NativeTransfer.Small.Frontier.Eight.Twins.R139.correct_i": [
+      "Quot.sound",
+      "propext"
+    ],
+    "SquareHex.MixedMoves.Marked.NativeWalls.NativeTransfer.Small.Frontier.Eight.Twins.R139.geometry": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SquareHex.MixedMoves.Marked.NativeWalls.NativeTransfer.Small.Frontier.Eight.Twins.R139.ownership": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SquareHex.MixedMoves.Marked.NativeWalls.NativeTransfer.Small.Frontier.Eight.Twins.R139.physical": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SquareHex.MixedMoves.Marked.NativeWalls.NativeTransfer.Small.Frontier.Eight.Twins.R139.recover": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SquareHex.MixedMoves.Marked.NativeWalls.NativeTransfer.Small.Frontier.Eight.Twins.R139.sections": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SquareHex.MixedMoves.Marked.NativeWalls.NativeTransfer.Small.Frontier.Eight.Twins.R139.seedBind": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SquareHex.MixedMoves.Marked.NativeWalls.NativeTransfer.Small.Frontier.Eight.Twins.R139.table_eq": [
+      "Quot.sound",
+      "propext"
+    ],
+    "SquareHex.MixedMoves.Marked.NativeWalls.NativeTransfer.Small.Frontier.Eight.Twins.alignment": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SquareHex.MixedMoves.Marked.NativeWalls.NativeTransfer.Small.Frontier.Eight.Twins.census_1674": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SquareHex.MixedMoves.Marked.NativeWalls.NativeTransfer.Small.Frontier.Eight.Twins.census_row137": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SquareHex.MixedMoves.Marked.NativeWalls.NativeTransfer.Small.Frontier.Eight.Twins.census_row139": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SquareHex.MixedMoves.Marked.NativeWalls.NativeTransfer.Small.Frontier.Eight.Twins.congruent": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SquareHex.MixedMoves.Marked.NativeWalls.NativeTransfer.Small.Frontier.Eight.Twins.fresh_false": [
+      "Quot.sound",
+      "propext"
+    ],
+    "SquareHex.MixedMoves.Marked.NativeWalls.NativeTransfer.Small.Frontier.Eight.Twins.full_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SquareHex.MixedMoves.Marked.NativeWalls.NativeTransfer.Small.Frontier.Eight.Twins.historical_covers": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SquareHex.MixedMoves.Marked.NativeWalls.NativeTransfer.Small.Frontier.Eight.Twins.inrange": [
+      "Quot.sound",
+      "propext"
+    ],
+    "SquareHex.MixedMoves.Marked.NativeWalls.NativeTransfer.Small.Frontier.Eight.Twins.label_rep": [
+      "propext"
+    ],
+    "SquareHex.MixedMoves.Marked.NativeWalls.NativeTransfer.Small.Frontier.Eight.Twins.onto137": [
+      "propext"
+    ],
+    "SquareHex.MixedMoves.Marked.NativeWalls.NativeTransfer.Small.Frontier.Eight.Twins.onto139": [
+      "propext"
+    ],
+    "SquareHex.MixedMoves.Marked.NativeWalls.NativeTransfer.Small.Frontier.Eight.Twins.past_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SquareHex.MixedMoves.Marked.NativeWalls.NativeTransfer.Small.Frontier.Eight.Twins.presentations": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SquareHex.MixedMoves.Marked.NativeWalls.NativeTransfer.Small.Frontier.Eight.Twins.proper_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SquareHex.MixedMoves.Marked.NativeWalls.NativeTransfer.Small.Frontier.Eight.Twins.realized": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SquareHex.MixedMoves.Marked.NativeWalls.NativeTransfer.Small.Frontier.Eight.Twins.shared_count": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SquareHex.MixedMoves.Marked.NativeWalls.NativeTransfer.Small.Frontier.Eight.Twins.shared_old": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SquareHex.MixedMoves.Marked.NativeWalls.NativeTransfer.Small.Frontier.Eight.Twins.shared_true": [
+      "Quot.sound",
+      "propext"
+    ],
+    "SquareHex.MixedMoves.Marked.NativeWalls.NativeTransfer.Small.Frontier.Eight.Twins.sound137x137": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SquareHex.MixedMoves.Marked.NativeWalls.NativeTransfer.Small.Frontier.Eight.Twins.sound137x139": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SquareHex.MixedMoves.Marked.NativeWalls.NativeTransfer.Small.Frontier.Eight.Twins.sound139x139": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SquareHex.MixedMoves.Marked.NativeWalls.NativeTransfer.Small.Packing.assemble": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SquareHex.MixedMoves.Marked.NativeWalls.NativeTransfer.Small.Packing.union_bit": [
+      "Quot.sound",
+      "propext"
+    ],
+    "SquareHex.NativeBank.bits_mem": [
+      "Quot.sound",
+      "propext"
+    ],
+    "SquareHex.NativeBank.filtered_mem": [
+      "Quot.sound",
+      "propext"
+    ]
+  }
+}

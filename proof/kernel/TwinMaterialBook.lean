@@ -1,0 +1,91 @@
+import TwinMaterialMoves000
+import TwinMaterialMoves010
+import TwinMaterialMoves020
+import TwinMaterialMoves030
+import TwinMaterialMoves040
+import TwinMaterialMoves050
+import TwinMaterialMoves060
+import TwinMaterialMoves070
+namespace SquareHex.MixedMoves.Marked.NativeWalls.NativeTransfer.Small.Frontier.Eight.Twins.Additional
+open Set Census Census.Geometry Canonical PairSearch KleinFans Template Internal MaterialCloud
+open SquareHex.E01Mass.Centered.Seams SquareHex.E01Mass.Centered.Seams.Packed.Numeric
+noncomputable section
+set_option maxRecDepth 65536
+set_option maxHeartbeats 0
+theorem arithmetic : D.Correct true := by
+  refine ⟨units,?_⟩
+  intro i;fin_cases i
+  exact mv0
+  exact mv1
+  exact mv2
+  exact mv3
+  exact mv4
+  exact mv5
+  exact mv6
+  exact mv7
+  exact mv8
+  exact mv9
+  exact mv10
+  exact mv11
+  exact mv12
+  exact mv13
+  exact mv14
+  exact mv15
+  exact mv16
+  exact mv17
+  exact mv18
+  exact mv19
+  exact mv20
+  exact mv21
+  exact mv22
+  exact mv23
+  exact mv24
+  exact mv25
+  exact mv26
+  exact mv27
+  exact mv28
+  exact mv29
+  exact mv30
+  exact mv31
+  exact mv32
+  exact mv33
+  exact mv34
+  exact mv35
+  exact mv36
+  exact mv37
+  exact mv38
+  exact mv39
+  exact mv40
+  exact mv41
+  exact mv42
+  exact mv43
+  exact mv44
+  exact mv45
+  exact mv46
+  exact mv47
+  exact mv48
+  exact mv49
+  exact mv50
+  exact mv51
+  exact mv52
+  exact mv53
+  exact mv54
+  exact mv55
+  exact mv56
+  exact mv57
+  exact mv58
+  exact mv59
+  exact mv60
+  exact mv61
+  exact mv62
+  exact mv63
+  exact mv64
+  exact mv65
+  exact mv66
+  exact mv67
+  exact mv68
+  exact mv69
+  exact mv70
+end
+end SquareHex.MixedMoves.Marked.NativeWalls.NativeTransfer.Small.Frontier.Eight.Twins.Additional
+#print axioms SquareHex.MixedMoves.Marked.NativeWalls.NativeTransfer.Small.Frontier.Eight.Twins.Additional.arithmetic
