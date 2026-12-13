@@ -1,0 +1,972 @@
+Namespace,Index,Exact Lean code,Representative witness or selector,Canonical row if expanded,Facet word if expanded,Family
+F,0,.inl (.inl (0 : Frontier.Code)),Frontier.union_onto (f := id),,,Earlier 132-class inventory
+F,1,.inl (.inl (1 : Frontier.Code)),Frontier.union_onto (f := id),,,Earlier 132-class inventory
+F,2,.inl (.inl (2 : Frontier.Code)),Frontier.union_onto (f := id),,,Earlier 132-class inventory
+F,3,.inl (.inl (3 : Frontier.Code)),Frontier.union_onto (f := id),,,Earlier 132-class inventory
+F,4,.inl (.inl (4 : Frontier.Code)),Frontier.union_onto (f := id),,,Earlier 132-class inventory
+F,5,.inl (.inl (5 : Frontier.Code)),Frontier.union_onto (f := id),,,Earlier 132-class inventory
+F,6,.inl (.inl (6 : Frontier.Code)),Frontier.union_onto (f := id),,,Earlier 132-class inventory
+F,7,.inl (.inl (7 : Frontier.Code)),Frontier.union_onto (f := id),,,Earlier 132-class inventory
+F,8,.inl (.inl (8 : Frontier.Code)),Frontier.union_onto (f := id),,,Earlier 132-class inventory
+F,9,.inl (.inl (9 : Frontier.Code)),Frontier.union_onto (f := id),,,Earlier 132-class inventory
+F,10,.inl (.inl (10 : Frontier.Code)),Frontier.union_onto (f := id),,,Earlier 132-class inventory
+F,11,.inl (.inl (11 : Frontier.Code)),Frontier.union_onto (f := id),,,Earlier 132-class inventory
+F,12,.inl (.inl (12 : Frontier.Code)),Frontier.union_onto (f := id),,,Earlier 132-class inventory
+F,13,.inl (.inl (13 : Frontier.Code)),Frontier.union_onto (f := id),,,Earlier 132-class inventory
+F,14,.inl (.inl (14 : Frontier.Code)),Frontier.union_onto (f := id),,,Earlier 132-class inventory
+F,15,.inl (.inl (15 : Frontier.Code)),Frontier.union_onto (f := id),,,Earlier 132-class inventory
+F,16,.inl (.inl (16 : Frontier.Code)),Frontier.union_onto (f := id),,,Earlier 132-class inventory
+F,17,.inl (.inl (17 : Frontier.Code)),Frontier.union_onto (f := id),,,Earlier 132-class inventory
+F,18,.inl (.inl (18 : Frontier.Code)),Frontier.union_onto (f := id),,,Earlier 132-class inventory
+F,19,.inl (.inl (19 : Frontier.Code)),Frontier.union_onto (f := id),,,Earlier 132-class inventory
+F,20,.inl (.inl (20 : Frontier.Code)),Frontier.union_onto (f := id),,,Earlier 132-class inventory
+F,21,.inl (.inl (21 : Frontier.Code)),Frontier.union_onto (f := id),,,Earlier 132-class inventory
+F,22,.inl (.inl (22 : Frontier.Code)),Frontier.union_onto (f := id),,,Earlier 132-class inventory
+F,23,.inl (.inl (23 : Frontier.Code)),Frontier.union_onto (f := id),,,Earlier 132-class inventory
+F,24,.inl (.inl (24 : Frontier.Code)),Frontier.union_onto (f := id),,,Earlier 132-class inventory
+F,25,.inl (.inl (25 : Frontier.Code)),Frontier.union_onto (f := id),,,Earlier 132-class inventory
+F,26,.inl (.inl (26 : Frontier.Code)),Frontier.union_onto (f := id),,,Earlier 132-class inventory
+F,27,.inl (.inl (27 : Frontier.Code)),Frontier.union_onto (f := id),,,Earlier 132-class inventory
+F,28,.inl (.inl (28 : Frontier.Code)),Frontier.union_onto (f := id),,,Earlier 132-class inventory
+F,29,.inl (.inl (29 : Frontier.Code)),Frontier.union_onto (f := id),,,Earlier 132-class inventory
+F,30,.inl (.inl (30 : Frontier.Code)),Frontier.union_onto (f := id),,,Earlier 132-class inventory
+F,31,.inl (.inl (31 : Frontier.Code)),Frontier.union_onto (f := id),,,Earlier 132-class inventory
+F,32,.inl (.inl (32 : Frontier.Code)),Frontier.union_onto (f := id),,,Earlier 132-class inventory
+F,33,.inl (.inl (33 : Frontier.Code)),Frontier.union_onto (f := id),,,Earlier 132-class inventory
+F,34,.inl (.inl (34 : Frontier.Code)),Frontier.union_onto (f := id),,,Earlier 132-class inventory
+F,35,.inl (.inl (35 : Frontier.Code)),Frontier.union_onto (f := id),,,Earlier 132-class inventory
+F,36,.inl (.inl (36 : Frontier.Code)),Frontier.union_onto (f := id),,,Earlier 132-class inventory
+F,37,.inl (.inl (37 : Frontier.Code)),Frontier.union_onto (f := id),,,Earlier 132-class inventory
+F,38,.inl (.inl (38 : Frontier.Code)),Frontier.union_onto (f := id),,,Earlier 132-class inventory
+F,39,.inl (.inl (39 : Frontier.Code)),Frontier.union_onto (f := id),,,Earlier 132-class inventory
+F,40,.inl (.inl (40 : Frontier.Code)),Frontier.union_onto (f := id),,,Earlier 132-class inventory
+F,41,.inl (.inl (41 : Frontier.Code)),Frontier.union_onto (f := id),,,Earlier 132-class inventory
+F,42,.inl (.inl (42 : Frontier.Code)),Frontier.union_onto (f := id),,,Earlier 132-class inventory
+F,43,.inl (.inl (43 : Frontier.Code)),Frontier.union_onto (f := id),,,Earlier 132-class inventory
+F,44,.inl (.inl (44 : Frontier.Code)),Frontier.union_onto (f := id),,,Earlier 132-class inventory
+F,45,.inl (.inl (45 : Frontier.Code)),Frontier.union_onto (f := id),,,Earlier 132-class inventory
+F,46,.inl (.inl (46 : Frontier.Code)),Frontier.union_onto (f := id),,,Earlier 132-class inventory
+F,47,.inl (.inl (47 : Frontier.Code)),Frontier.union_onto (f := id),,,Earlier 132-class inventory
+F,48,.inl (.inl (48 : Frontier.Code)),Frontier.union_onto (f := id),,,Earlier 132-class inventory
+F,49,.inl (.inl (49 : Frontier.Code)),Frontier.union_onto (f := id),,,Earlier 132-class inventory
+F,50,.inl (.inl (50 : Frontier.Code)),Frontier.union_onto (f := id),,,Earlier 132-class inventory
+F,51,.inl (.inl (51 : Frontier.Code)),Frontier.union_onto (f := id),,,Earlier 132-class inventory
+F,52,.inl (.inl (52 : Frontier.Code)),Frontier.union_onto (f := id),,,Earlier 132-class inventory
+F,53,.inl (.inl (53 : Frontier.Code)),Frontier.union_onto (f := id),,,Earlier 132-class inventory
+F,54,.inl (.inl (54 : Frontier.Code)),Frontier.union_onto (f := id),,,Earlier 132-class inventory
+F,55,.inl (.inl (55 : Frontier.Code)),Frontier.union_onto (f := id),,,Earlier 132-class inventory
+F,56,.inl (.inl (56 : Frontier.Code)),Frontier.union_onto (f := id),,,Earlier 132-class inventory
+F,57,.inl (.inl (57 : Frontier.Code)),Frontier.union_onto (f := id),,,Earlier 132-class inventory
+F,58,.inl (.inl (58 : Frontier.Code)),Frontier.union_onto (f := id),,,Earlier 132-class inventory
+F,59,.inl (.inl (59 : Frontier.Code)),Frontier.union_onto (f := id),,,Earlier 132-class inventory
+F,60,.inl (.inl (60 : Frontier.Code)),Frontier.union_onto (f := id),,,Earlier 132-class inventory
+F,61,.inl (.inl (61 : Frontier.Code)),Frontier.union_onto (f := id),,,Earlier 132-class inventory
+F,62,.inl (.inl (62 : Frontier.Code)),Frontier.union_onto (f := id),,,Earlier 132-class inventory
+F,63,.inl (.inl (63 : Frontier.Code)),Frontier.union_onto (f := id),,,Earlier 132-class inventory
+F,64,.inl (.inl (64 : Frontier.Code)),Frontier.union_onto (f := id),,,Earlier 132-class inventory
+F,65,.inl (.inl (65 : Frontier.Code)),Frontier.union_onto (f := id),,,Earlier 132-class inventory
+F,66,.inl (.inl (66 : Frontier.Code)),Frontier.union_onto (f := id),,,Earlier 132-class inventory
+F,67,.inl (.inl (67 : Frontier.Code)),Frontier.union_onto (f := id),,,Earlier 132-class inventory
+F,68,.inl (.inl (68 : Frontier.Code)),Frontier.union_onto (f := id),,,Earlier 132-class inventory
+F,69,.inl (.inl (69 : Frontier.Code)),Frontier.union_onto (f := id),,,Earlier 132-class inventory
+F,70,.inl (.inl (70 : Frontier.Code)),Frontier.union_onto (f := id),,,Earlier 132-class inventory
+F,71,.inl (.inl (71 : Frontier.Code)),Frontier.union_onto (f := id),,,Earlier 132-class inventory
+F,72,.inl (.inl (72 : Frontier.Code)),Frontier.union_onto (f := id),,,Earlier 132-class inventory
+F,73,.inl (.inl (73 : Frontier.Code)),Frontier.union_onto (f := id),,,Earlier 132-class inventory
+F,74,.inl (.inl (74 : Frontier.Code)),Frontier.union_onto (f := id),,,Earlier 132-class inventory
+F,75,.inl (.inl (75 : Frontier.Code)),Frontier.union_onto (f := id),,,Earlier 132-class inventory
+F,76,.inl (.inl (76 : Frontier.Code)),Frontier.union_onto (f := id),,,Earlier 132-class inventory
+F,77,.inl (.inl (77 : Frontier.Code)),Frontier.union_onto (f := id),,,Earlier 132-class inventory
+F,78,.inl (.inl (78 : Frontier.Code)),Frontier.union_onto (f := id),,,Earlier 132-class inventory
+F,79,.inl (.inl (79 : Frontier.Code)),Frontier.union_onto (f := id),,,Earlier 132-class inventory
+F,80,.inl (.inl (80 : Frontier.Code)),Frontier.union_onto (f := id),,,Earlier 132-class inventory
+F,81,.inl (.inl (81 : Frontier.Code)),Frontier.union_onto (f := id),,,Earlier 132-class inventory
+F,82,.inl (.inl (82 : Frontier.Code)),Frontier.union_onto (f := id),,,Earlier 132-class inventory
+F,83,.inl (.inl (83 : Frontier.Code)),Frontier.union_onto (f := id),,,Earlier 132-class inventory
+F,84,.inl (.inl (84 : Frontier.Code)),Frontier.union_onto (f := id),,,Earlier 132-class inventory
+F,85,.inl (.inl (85 : Frontier.Code)),Frontier.union_onto (f := id),,,Earlier 132-class inventory
+F,86,.inl (.inl (86 : Frontier.Code)),Frontier.union_onto (f := id),,,Earlier 132-class inventory
+F,87,.inl (.inl (87 : Frontier.Code)),Frontier.union_onto (f := id),,,Earlier 132-class inventory
+F,88,.inl (.inl (88 : Frontier.Code)),Frontier.union_onto (f := id),,,Earlier 132-class inventory
+F,89,.inl (.inl (89 : Frontier.Code)),Frontier.union_onto (f := id),,,Earlier 132-class inventory
+F,90,.inl (.inl (90 : Frontier.Code)),Frontier.union_onto (f := id),,,Earlier 132-class inventory
+F,91,.inl (.inl (91 : Frontier.Code)),Frontier.union_onto (f := id),,,Earlier 132-class inventory
+F,92,.inl (.inl (92 : Frontier.Code)),Frontier.union_onto (f := id),,,Earlier 132-class inventory
+F,93,.inl (.inl (93 : Frontier.Code)),Frontier.union_onto (f := id),,,Earlier 132-class inventory
+F,94,.inl (.inl (94 : Frontier.Code)),Frontier.union_onto (f := id),,,Earlier 132-class inventory
+F,95,.inl (.inl (95 : Frontier.Code)),Frontier.union_onto (f := id),,,Earlier 132-class inventory
+F,96,.inl (.inl (96 : Frontier.Code)),Frontier.union_onto (f := id),,,Earlier 132-class inventory
+F,97,.inl (.inl (97 : Frontier.Code)),Frontier.union_onto (f := id),,,Earlier 132-class inventory
+F,98,.inl (.inl (98 : Frontier.Code)),Frontier.union_onto (f := id),,,Earlier 132-class inventory
+F,99,.inl (.inl (99 : Frontier.Code)),Frontier.union_onto (f := id),,,Earlier 132-class inventory
+F,100,.inl (.inl (100 : Frontier.Code)),Frontier.union_onto (f := id),,,Earlier 132-class inventory
+F,101,.inl (.inl (101 : Frontier.Code)),Frontier.union_onto (f := id),,,Earlier 132-class inventory
+F,102,.inl (.inl (102 : Frontier.Code)),Frontier.union_onto (f := id),,,Earlier 132-class inventory
+F,103,.inl (.inl (103 : Frontier.Code)),Frontier.union_onto (f := id),,,Earlier 132-class inventory
+F,104,.inl (.inl (104 : Frontier.Code)),Frontier.union_onto (f := id),,,Earlier 132-class inventory
+F,105,.inl (.inl (105 : Frontier.Code)),Frontier.union_onto (f := id),,,Earlier 132-class inventory
+F,106,.inl (.inl (106 : Frontier.Code)),Frontier.union_onto (f := id),,,Earlier 132-class inventory
+F,107,.inl (.inl (107 : Frontier.Code)),Frontier.union_onto (f := id),,,Earlier 132-class inventory
+F,108,.inl (.inl (108 : Frontier.Code)),Frontier.union_onto (f := id),,,Earlier 132-class inventory
+F,109,.inl (.inl (109 : Frontier.Code)),Frontier.union_onto (f := id),,,Earlier 132-class inventory
+F,110,.inl (.inl (110 : Frontier.Code)),Frontier.union_onto (f := id),,,Earlier 132-class inventory
+F,111,.inl (.inl (111 : Frontier.Code)),Frontier.union_onto (f := id),,,Earlier 132-class inventory
+F,112,.inl (.inl (112 : Frontier.Code)),Frontier.union_onto (f := id),,,Earlier 132-class inventory
+F,113,.inl (.inl (113 : Frontier.Code)),Frontier.union_onto (f := id),,,Earlier 132-class inventory
+F,114,.inl (.inl (114 : Frontier.Code)),Frontier.union_onto (f := id),,,Earlier 132-class inventory
+F,115,.inl (.inl (115 : Frontier.Code)),Frontier.union_onto (f := id),,,Earlier 132-class inventory
+F,116,.inl (.inl (116 : Frontier.Code)),Frontier.union_onto (f := id),,,Earlier 132-class inventory
+F,117,.inl (.inl (117 : Frontier.Code)),Frontier.union_onto (f := id),,,Earlier 132-class inventory
+F,118,.inl (.inl (118 : Frontier.Code)),Frontier.union_onto (f := id),,,Earlier 132-class inventory
+F,119,.inl (.inl (119 : Frontier.Code)),Frontier.union_onto (f := id),,,Earlier 132-class inventory
+F,120,.inl (.inl (120 : Frontier.Code)),Frontier.union_onto (f := id),,,Earlier 132-class inventory
+F,121,.inl (.inl (121 : Frontier.Code)),Frontier.union_onto (f := id),,,Earlier 132-class inventory
+F,122,.inl (.inl (122 : Frontier.Code)),Frontier.union_onto (f := id),,,Earlier 132-class inventory
+F,123,.inl (.inl (123 : Frontier.Code)),Frontier.union_onto (f := id),,,Earlier 132-class inventory
+F,124,.inl (.inl (124 : Frontier.Code)),Frontier.union_onto (f := id),,,Earlier 132-class inventory
+F,125,.inl (.inl (125 : Frontier.Code)),Frontier.union_onto (f := id),,,Earlier 132-class inventory
+F,126,.inl (.inl (126 : Frontier.Code)),Frontier.union_onto (f := id),,,Earlier 132-class inventory
+F,127,.inl (.inl (127 : Frontier.Code)),Frontier.union_onto (f := id),,,Earlier 132-class inventory
+F,128,.inl (.inl (128 : Frontier.Code)),Frontier.union_onto (f := id),,,Earlier 132-class inventory
+F,129,.inl (.inl (129 : Frontier.Code)),Frontier.union_onto (f := id),,,Earlier 132-class inventory
+F,130,.inl (.inl (130 : Frontier.Code)),Frontier.union_onto (f := id),,,Earlier 132-class inventory
+F,131,.inl (.inl (131 : Frontier.Code)),Frontier.union_onto (f := id),,,Earlier 132-class inventory
+R12,0,.inl (.inr (0 : Fin 11)),.inl (.inr (1 : Fin 12)); R12.word,12,32768,New classes of row 12
+R12,1,.inl (.inr (1 : Fin 11)),.inl (.inr (2 : Fin 12)); R12.word,12,65536,New classes of row 12
+R12,2,.inl (.inr (2 : Fin 11)),.inl (.inr (3 : Fin 12)); R12.word,12,524288,New classes of row 12
+R12,3,.inl (.inr (3 : Fin 11)),.inl (.inr (4 : Fin 12)); R12.word,12,557056,New classes of row 12
+R12,4,.inl (.inr (4 : Fin 11)),.inl (.inr (5 : Fin 12)); R12.word,12,589824,New classes of row 12
+R12,5,.inl (.inr (5 : Fin 11)),.inl (.inr (6 : Fin 12)); R12.word,12,33554432,New classes of row 12
+R12,6,.inl (.inr (6 : Fin 11)),.inl (.inr (7 : Fin 12)); R12.word,12,33587200,New classes of row 12
+R12,7,.inl (.inr (7 : Fin 11)),.inl (.inr (8 : Fin 12)); R12.word,12,33619968,New classes of row 12
+R12,8,.inl (.inr (8 : Fin 11)),.inl (.inr (9 : Fin 12)); R12.word,12,34078720,New classes of row 12
+R12,9,.inl (.inr (9 : Fin 11)),.inl (.inr (10 : Fin 12)); R12.word,12,34111488,New classes of row 12
+R12,10,.inl (.inr (10 : Fin 11)),.inl (.inr (11 : Fin 12)); R12.word,12,34144256,New classes of row 12
+Twin,0,.inr (0 : Fin 828),.inr (Twins.rep (Joined.unrank (0 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,1,.inr (1 : Fin 828),.inr (Twins.rep (Joined.unrank (1 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,2,.inr (2 : Fin 828),.inr (Twins.rep (Joined.unrank (2 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,3,.inr (3 : Fin 828),.inr (Twins.rep (Joined.unrank (3 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,4,.inr (4 : Fin 828),.inr (Twins.rep (Joined.unrank (4 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,5,.inr (5 : Fin 828),.inr (Twins.rep (Joined.unrank (5 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,6,.inr (6 : Fin 828),.inr (Twins.rep (Joined.unrank (6 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,7,.inr (7 : Fin 828),.inr (Twins.rep (Joined.unrank (7 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,8,.inr (8 : Fin 828),.inr (Twins.rep (Joined.unrank (8 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,9,.inr (9 : Fin 828),.inr (Twins.rep (Joined.unrank (9 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,10,.inr (10 : Fin 828),.inr (Twins.rep (Joined.unrank (10 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,11,.inr (11 : Fin 828),.inr (Twins.rep (Joined.unrank (11 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,12,.inr (12 : Fin 828),.inr (Twins.rep (Joined.unrank (12 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,13,.inr (13 : Fin 828),.inr (Twins.rep (Joined.unrank (13 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,14,.inr (14 : Fin 828),.inr (Twins.rep (Joined.unrank (14 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,15,.inr (15 : Fin 828),.inr (Twins.rep (Joined.unrank (15 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,16,.inr (16 : Fin 828),.inr (Twins.rep (Joined.unrank (16 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,17,.inr (17 : Fin 828),.inr (Twins.rep (Joined.unrank (17 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,18,.inr (18 : Fin 828),.inr (Twins.rep (Joined.unrank (18 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,19,.inr (19 : Fin 828),.inr (Twins.rep (Joined.unrank (19 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,20,.inr (20 : Fin 828),.inr (Twins.rep (Joined.unrank (20 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,21,.inr (21 : Fin 828),.inr (Twins.rep (Joined.unrank (21 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,22,.inr (22 : Fin 828),.inr (Twins.rep (Joined.unrank (22 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,23,.inr (23 : Fin 828),.inr (Twins.rep (Joined.unrank (23 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,24,.inr (24 : Fin 828),.inr (Twins.rep (Joined.unrank (24 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,25,.inr (25 : Fin 828),.inr (Twins.rep (Joined.unrank (25 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,26,.inr (26 : Fin 828),.inr (Twins.rep (Joined.unrank (26 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,27,.inr (27 : Fin 828),.inr (Twins.rep (Joined.unrank (27 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,28,.inr (28 : Fin 828),.inr (Twins.rep (Joined.unrank (28 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,29,.inr (29 : Fin 828),.inr (Twins.rep (Joined.unrank (29 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,30,.inr (30 : Fin 828),.inr (Twins.rep (Joined.unrank (30 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,31,.inr (31 : Fin 828),.inr (Twins.rep (Joined.unrank (31 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,32,.inr (32 : Fin 828),.inr (Twins.rep (Joined.unrank (32 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,33,.inr (33 : Fin 828),.inr (Twins.rep (Joined.unrank (33 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,34,.inr (34 : Fin 828),.inr (Twins.rep (Joined.unrank (34 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,35,.inr (35 : Fin 828),.inr (Twins.rep (Joined.unrank (35 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,36,.inr (36 : Fin 828),.inr (Twins.rep (Joined.unrank (36 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,37,.inr (37 : Fin 828),.inr (Twins.rep (Joined.unrank (37 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,38,.inr (38 : Fin 828),.inr (Twins.rep (Joined.unrank (38 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,39,.inr (39 : Fin 828),.inr (Twins.rep (Joined.unrank (39 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,40,.inr (40 : Fin 828),.inr (Twins.rep (Joined.unrank (40 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,41,.inr (41 : Fin 828),.inr (Twins.rep (Joined.unrank (41 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,42,.inr (42 : Fin 828),.inr (Twins.rep (Joined.unrank (42 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,43,.inr (43 : Fin 828),.inr (Twins.rep (Joined.unrank (43 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,44,.inr (44 : Fin 828),.inr (Twins.rep (Joined.unrank (44 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,45,.inr (45 : Fin 828),.inr (Twins.rep (Joined.unrank (45 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,46,.inr (46 : Fin 828),.inr (Twins.rep (Joined.unrank (46 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,47,.inr (47 : Fin 828),.inr (Twins.rep (Joined.unrank (47 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,48,.inr (48 : Fin 828),.inr (Twins.rep (Joined.unrank (48 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,49,.inr (49 : Fin 828),.inr (Twins.rep (Joined.unrank (49 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,50,.inr (50 : Fin 828),.inr (Twins.rep (Joined.unrank (50 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,51,.inr (51 : Fin 828),.inr (Twins.rep (Joined.unrank (51 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,52,.inr (52 : Fin 828),.inr (Twins.rep (Joined.unrank (52 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,53,.inr (53 : Fin 828),.inr (Twins.rep (Joined.unrank (53 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,54,.inr (54 : Fin 828),.inr (Twins.rep (Joined.unrank (54 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,55,.inr (55 : Fin 828),.inr (Twins.rep (Joined.unrank (55 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,56,.inr (56 : Fin 828),.inr (Twins.rep (Joined.unrank (56 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,57,.inr (57 : Fin 828),.inr (Twins.rep (Joined.unrank (57 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,58,.inr (58 : Fin 828),.inr (Twins.rep (Joined.unrank (58 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,59,.inr (59 : Fin 828),.inr (Twins.rep (Joined.unrank (59 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,60,.inr (60 : Fin 828),.inr (Twins.rep (Joined.unrank (60 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,61,.inr (61 : Fin 828),.inr (Twins.rep (Joined.unrank (61 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,62,.inr (62 : Fin 828),.inr (Twins.rep (Joined.unrank (62 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,63,.inr (63 : Fin 828),.inr (Twins.rep (Joined.unrank (63 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,64,.inr (64 : Fin 828),.inr (Twins.rep (Joined.unrank (64 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,65,.inr (65 : Fin 828),.inr (Twins.rep (Joined.unrank (65 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,66,.inr (66 : Fin 828),.inr (Twins.rep (Joined.unrank (66 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,67,.inr (67 : Fin 828),.inr (Twins.rep (Joined.unrank (67 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,68,.inr (68 : Fin 828),.inr (Twins.rep (Joined.unrank (68 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,69,.inr (69 : Fin 828),.inr (Twins.rep (Joined.unrank (69 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,70,.inr (70 : Fin 828),.inr (Twins.rep (Joined.unrank (70 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,71,.inr (71 : Fin 828),.inr (Twins.rep (Joined.unrank (71 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,72,.inr (72 : Fin 828),.inr (Twins.rep (Joined.unrank (72 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,73,.inr (73 : Fin 828),.inr (Twins.rep (Joined.unrank (73 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,74,.inr (74 : Fin 828),.inr (Twins.rep (Joined.unrank (74 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,75,.inr (75 : Fin 828),.inr (Twins.rep (Joined.unrank (75 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,76,.inr (76 : Fin 828),.inr (Twins.rep (Joined.unrank (76 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,77,.inr (77 : Fin 828),.inr (Twins.rep (Joined.unrank (77 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,78,.inr (78 : Fin 828),.inr (Twins.rep (Joined.unrank (78 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,79,.inr (79 : Fin 828),.inr (Twins.rep (Joined.unrank (79 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,80,.inr (80 : Fin 828),.inr (Twins.rep (Joined.unrank (80 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,81,.inr (81 : Fin 828),.inr (Twins.rep (Joined.unrank (81 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,82,.inr (82 : Fin 828),.inr (Twins.rep (Joined.unrank (82 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,83,.inr (83 : Fin 828),.inr (Twins.rep (Joined.unrank (83 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,84,.inr (84 : Fin 828),.inr (Twins.rep (Joined.unrank (84 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,85,.inr (85 : Fin 828),.inr (Twins.rep (Joined.unrank (85 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,86,.inr (86 : Fin 828),.inr (Twins.rep (Joined.unrank (86 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,87,.inr (87 : Fin 828),.inr (Twins.rep (Joined.unrank (87 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,88,.inr (88 : Fin 828),.inr (Twins.rep (Joined.unrank (88 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,89,.inr (89 : Fin 828),.inr (Twins.rep (Joined.unrank (89 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,90,.inr (90 : Fin 828),.inr (Twins.rep (Joined.unrank (90 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,91,.inr (91 : Fin 828),.inr (Twins.rep (Joined.unrank (91 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,92,.inr (92 : Fin 828),.inr (Twins.rep (Joined.unrank (92 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,93,.inr (93 : Fin 828),.inr (Twins.rep (Joined.unrank (93 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,94,.inr (94 : Fin 828),.inr (Twins.rep (Joined.unrank (94 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,95,.inr (95 : Fin 828),.inr (Twins.rep (Joined.unrank (95 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,96,.inr (96 : Fin 828),.inr (Twins.rep (Joined.unrank (96 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,97,.inr (97 : Fin 828),.inr (Twins.rep (Joined.unrank (97 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,98,.inr (98 : Fin 828),.inr (Twins.rep (Joined.unrank (98 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,99,.inr (99 : Fin 828),.inr (Twins.rep (Joined.unrank (99 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,100,.inr (100 : Fin 828),.inr (Twins.rep (Joined.unrank (100 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,101,.inr (101 : Fin 828),.inr (Twins.rep (Joined.unrank (101 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,102,.inr (102 : Fin 828),.inr (Twins.rep (Joined.unrank (102 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,103,.inr (103 : Fin 828),.inr (Twins.rep (Joined.unrank (103 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,104,.inr (104 : Fin 828),.inr (Twins.rep (Joined.unrank (104 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,105,.inr (105 : Fin 828),.inr (Twins.rep (Joined.unrank (105 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,106,.inr (106 : Fin 828),.inr (Twins.rep (Joined.unrank (106 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,107,.inr (107 : Fin 828),.inr (Twins.rep (Joined.unrank (107 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,108,.inr (108 : Fin 828),.inr (Twins.rep (Joined.unrank (108 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,109,.inr (109 : Fin 828),.inr (Twins.rep (Joined.unrank (109 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,110,.inr (110 : Fin 828),.inr (Twins.rep (Joined.unrank (110 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,111,.inr (111 : Fin 828),.inr (Twins.rep (Joined.unrank (111 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,112,.inr (112 : Fin 828),.inr (Twins.rep (Joined.unrank (112 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,113,.inr (113 : Fin 828),.inr (Twins.rep (Joined.unrank (113 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,114,.inr (114 : Fin 828),.inr (Twins.rep (Joined.unrank (114 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,115,.inr (115 : Fin 828),.inr (Twins.rep (Joined.unrank (115 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,116,.inr (116 : Fin 828),.inr (Twins.rep (Joined.unrank (116 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,117,.inr (117 : Fin 828),.inr (Twins.rep (Joined.unrank (117 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,118,.inr (118 : Fin 828),.inr (Twins.rep (Joined.unrank (118 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,119,.inr (119 : Fin 828),.inr (Twins.rep (Joined.unrank (119 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,120,.inr (120 : Fin 828),.inr (Twins.rep (Joined.unrank (120 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,121,.inr (121 : Fin 828),.inr (Twins.rep (Joined.unrank (121 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,122,.inr (122 : Fin 828),.inr (Twins.rep (Joined.unrank (122 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,123,.inr (123 : Fin 828),.inr (Twins.rep (Joined.unrank (123 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,124,.inr (124 : Fin 828),.inr (Twins.rep (Joined.unrank (124 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,125,.inr (125 : Fin 828),.inr (Twins.rep (Joined.unrank (125 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,126,.inr (126 : Fin 828),.inr (Twins.rep (Joined.unrank (126 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,127,.inr (127 : Fin 828),.inr (Twins.rep (Joined.unrank (127 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,128,.inr (128 : Fin 828),.inr (Twins.rep (Joined.unrank (128 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,129,.inr (129 : Fin 828),.inr (Twins.rep (Joined.unrank (129 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,130,.inr (130 : Fin 828),.inr (Twins.rep (Joined.unrank (130 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,131,.inr (131 : Fin 828),.inr (Twins.rep (Joined.unrank (131 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,132,.inr (132 : Fin 828),.inr (Twins.rep (Joined.unrank (132 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,133,.inr (133 : Fin 828),.inr (Twins.rep (Joined.unrank (133 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,134,.inr (134 : Fin 828),.inr (Twins.rep (Joined.unrank (134 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,135,.inr (135 : Fin 828),.inr (Twins.rep (Joined.unrank (135 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,136,.inr (136 : Fin 828),.inr (Twins.rep (Joined.unrank (136 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,137,.inr (137 : Fin 828),.inr (Twins.rep (Joined.unrank (137 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,138,.inr (138 : Fin 828),.inr (Twins.rep (Joined.unrank (138 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,139,.inr (139 : Fin 828),.inr (Twins.rep (Joined.unrank (139 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,140,.inr (140 : Fin 828),.inr (Twins.rep (Joined.unrank (140 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,141,.inr (141 : Fin 828),.inr (Twins.rep (Joined.unrank (141 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,142,.inr (142 : Fin 828),.inr (Twins.rep (Joined.unrank (142 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,143,.inr (143 : Fin 828),.inr (Twins.rep (Joined.unrank (143 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,144,.inr (144 : Fin 828),.inr (Twins.rep (Joined.unrank (144 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,145,.inr (145 : Fin 828),.inr (Twins.rep (Joined.unrank (145 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,146,.inr (146 : Fin 828),.inr (Twins.rep (Joined.unrank (146 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,147,.inr (147 : Fin 828),.inr (Twins.rep (Joined.unrank (147 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,148,.inr (148 : Fin 828),.inr (Twins.rep (Joined.unrank (148 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,149,.inr (149 : Fin 828),.inr (Twins.rep (Joined.unrank (149 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,150,.inr (150 : Fin 828),.inr (Twins.rep (Joined.unrank (150 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,151,.inr (151 : Fin 828),.inr (Twins.rep (Joined.unrank (151 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,152,.inr (152 : Fin 828),.inr (Twins.rep (Joined.unrank (152 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,153,.inr (153 : Fin 828),.inr (Twins.rep (Joined.unrank (153 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,154,.inr (154 : Fin 828),.inr (Twins.rep (Joined.unrank (154 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,155,.inr (155 : Fin 828),.inr (Twins.rep (Joined.unrank (155 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,156,.inr (156 : Fin 828),.inr (Twins.rep (Joined.unrank (156 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,157,.inr (157 : Fin 828),.inr (Twins.rep (Joined.unrank (157 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,158,.inr (158 : Fin 828),.inr (Twins.rep (Joined.unrank (158 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,159,.inr (159 : Fin 828),.inr (Twins.rep (Joined.unrank (159 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,160,.inr (160 : Fin 828),.inr (Twins.rep (Joined.unrank (160 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,161,.inr (161 : Fin 828),.inr (Twins.rep (Joined.unrank (161 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,162,.inr (162 : Fin 828),.inr (Twins.rep (Joined.unrank (162 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,163,.inr (163 : Fin 828),.inr (Twins.rep (Joined.unrank (163 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,164,.inr (164 : Fin 828),.inr (Twins.rep (Joined.unrank (164 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,165,.inr (165 : Fin 828),.inr (Twins.rep (Joined.unrank (165 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,166,.inr (166 : Fin 828),.inr (Twins.rep (Joined.unrank (166 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,167,.inr (167 : Fin 828),.inr (Twins.rep (Joined.unrank (167 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,168,.inr (168 : Fin 828),.inr (Twins.rep (Joined.unrank (168 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,169,.inr (169 : Fin 828),.inr (Twins.rep (Joined.unrank (169 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,170,.inr (170 : Fin 828),.inr (Twins.rep (Joined.unrank (170 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,171,.inr (171 : Fin 828),.inr (Twins.rep (Joined.unrank (171 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,172,.inr (172 : Fin 828),.inr (Twins.rep (Joined.unrank (172 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,173,.inr (173 : Fin 828),.inr (Twins.rep (Joined.unrank (173 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,174,.inr (174 : Fin 828),.inr (Twins.rep (Joined.unrank (174 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,175,.inr (175 : Fin 828),.inr (Twins.rep (Joined.unrank (175 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,176,.inr (176 : Fin 828),.inr (Twins.rep (Joined.unrank (176 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,177,.inr (177 : Fin 828),.inr (Twins.rep (Joined.unrank (177 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,178,.inr (178 : Fin 828),.inr (Twins.rep (Joined.unrank (178 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,179,.inr (179 : Fin 828),.inr (Twins.rep (Joined.unrank (179 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,180,.inr (180 : Fin 828),.inr (Twins.rep (Joined.unrank (180 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,181,.inr (181 : Fin 828),.inr (Twins.rep (Joined.unrank (181 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,182,.inr (182 : Fin 828),.inr (Twins.rep (Joined.unrank (182 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,183,.inr (183 : Fin 828),.inr (Twins.rep (Joined.unrank (183 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,184,.inr (184 : Fin 828),.inr (Twins.rep (Joined.unrank (184 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,185,.inr (185 : Fin 828),.inr (Twins.rep (Joined.unrank (185 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,186,.inr (186 : Fin 828),.inr (Twins.rep (Joined.unrank (186 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,187,.inr (187 : Fin 828),.inr (Twins.rep (Joined.unrank (187 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,188,.inr (188 : Fin 828),.inr (Twins.rep (Joined.unrank (188 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,189,.inr (189 : Fin 828),.inr (Twins.rep (Joined.unrank (189 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,190,.inr (190 : Fin 828),.inr (Twins.rep (Joined.unrank (190 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,191,.inr (191 : Fin 828),.inr (Twins.rep (Joined.unrank (191 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,192,.inr (192 : Fin 828),.inr (Twins.rep (Joined.unrank (192 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,193,.inr (193 : Fin 828),.inr (Twins.rep (Joined.unrank (193 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,194,.inr (194 : Fin 828),.inr (Twins.rep (Joined.unrank (194 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,195,.inr (195 : Fin 828),.inr (Twins.rep (Joined.unrank (195 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,196,.inr (196 : Fin 828),.inr (Twins.rep (Joined.unrank (196 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,197,.inr (197 : Fin 828),.inr (Twins.rep (Joined.unrank (197 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,198,.inr (198 : Fin 828),.inr (Twins.rep (Joined.unrank (198 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,199,.inr (199 : Fin 828),.inr (Twins.rep (Joined.unrank (199 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,200,.inr (200 : Fin 828),.inr (Twins.rep (Joined.unrank (200 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,201,.inr (201 : Fin 828),.inr (Twins.rep (Joined.unrank (201 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,202,.inr (202 : Fin 828),.inr (Twins.rep (Joined.unrank (202 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,203,.inr (203 : Fin 828),.inr (Twins.rep (Joined.unrank (203 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,204,.inr (204 : Fin 828),.inr (Twins.rep (Joined.unrank (204 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,205,.inr (205 : Fin 828),.inr (Twins.rep (Joined.unrank (205 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,206,.inr (206 : Fin 828),.inr (Twins.rep (Joined.unrank (206 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,207,.inr (207 : Fin 828),.inr (Twins.rep (Joined.unrank (207 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,208,.inr (208 : Fin 828),.inr (Twins.rep (Joined.unrank (208 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,209,.inr (209 : Fin 828),.inr (Twins.rep (Joined.unrank (209 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,210,.inr (210 : Fin 828),.inr (Twins.rep (Joined.unrank (210 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,211,.inr (211 : Fin 828),.inr (Twins.rep (Joined.unrank (211 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,212,.inr (212 : Fin 828),.inr (Twins.rep (Joined.unrank (212 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,213,.inr (213 : Fin 828),.inr (Twins.rep (Joined.unrank (213 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,214,.inr (214 : Fin 828),.inr (Twins.rep (Joined.unrank (214 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,215,.inr (215 : Fin 828),.inr (Twins.rep (Joined.unrank (215 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,216,.inr (216 : Fin 828),.inr (Twins.rep (Joined.unrank (216 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,217,.inr (217 : Fin 828),.inr (Twins.rep (Joined.unrank (217 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,218,.inr (218 : Fin 828),.inr (Twins.rep (Joined.unrank (218 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,219,.inr (219 : Fin 828),.inr (Twins.rep (Joined.unrank (219 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,220,.inr (220 : Fin 828),.inr (Twins.rep (Joined.unrank (220 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,221,.inr (221 : Fin 828),.inr (Twins.rep (Joined.unrank (221 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,222,.inr (222 : Fin 828),.inr (Twins.rep (Joined.unrank (222 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,223,.inr (223 : Fin 828),.inr (Twins.rep (Joined.unrank (223 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,224,.inr (224 : Fin 828),.inr (Twins.rep (Joined.unrank (224 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,225,.inr (225 : Fin 828),.inr (Twins.rep (Joined.unrank (225 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,226,.inr (226 : Fin 828),.inr (Twins.rep (Joined.unrank (226 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,227,.inr (227 : Fin 828),.inr (Twins.rep (Joined.unrank (227 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,228,.inr (228 : Fin 828),.inr (Twins.rep (Joined.unrank (228 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,229,.inr (229 : Fin 828),.inr (Twins.rep (Joined.unrank (229 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,230,.inr (230 : Fin 828),.inr (Twins.rep (Joined.unrank (230 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,231,.inr (231 : Fin 828),.inr (Twins.rep (Joined.unrank (231 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,232,.inr (232 : Fin 828),.inr (Twins.rep (Joined.unrank (232 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,233,.inr (233 : Fin 828),.inr (Twins.rep (Joined.unrank (233 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,234,.inr (234 : Fin 828),.inr (Twins.rep (Joined.unrank (234 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,235,.inr (235 : Fin 828),.inr (Twins.rep (Joined.unrank (235 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,236,.inr (236 : Fin 828),.inr (Twins.rep (Joined.unrank (236 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,237,.inr (237 : Fin 828),.inr (Twins.rep (Joined.unrank (237 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,238,.inr (238 : Fin 828),.inr (Twins.rep (Joined.unrank (238 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,239,.inr (239 : Fin 828),.inr (Twins.rep (Joined.unrank (239 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,240,.inr (240 : Fin 828),.inr (Twins.rep (Joined.unrank (240 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,241,.inr (241 : Fin 828),.inr (Twins.rep (Joined.unrank (241 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,242,.inr (242 : Fin 828),.inr (Twins.rep (Joined.unrank (242 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,243,.inr (243 : Fin 828),.inr (Twins.rep (Joined.unrank (243 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,244,.inr (244 : Fin 828),.inr (Twins.rep (Joined.unrank (244 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,245,.inr (245 : Fin 828),.inr (Twins.rep (Joined.unrank (245 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,246,.inr (246 : Fin 828),.inr (Twins.rep (Joined.unrank (246 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,247,.inr (247 : Fin 828),.inr (Twins.rep (Joined.unrank (247 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,248,.inr (248 : Fin 828),.inr (Twins.rep (Joined.unrank (248 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,249,.inr (249 : Fin 828),.inr (Twins.rep (Joined.unrank (249 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,250,.inr (250 : Fin 828),.inr (Twins.rep (Joined.unrank (250 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,251,.inr (251 : Fin 828),.inr (Twins.rep (Joined.unrank (251 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,252,.inr (252 : Fin 828),.inr (Twins.rep (Joined.unrank (252 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,253,.inr (253 : Fin 828),.inr (Twins.rep (Joined.unrank (253 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,254,.inr (254 : Fin 828),.inr (Twins.rep (Joined.unrank (254 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,255,.inr (255 : Fin 828),.inr (Twins.rep (Joined.unrank (255 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,256,.inr (256 : Fin 828),.inr (Twins.rep (Joined.unrank (256 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,257,.inr (257 : Fin 828),.inr (Twins.rep (Joined.unrank (257 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,258,.inr (258 : Fin 828),.inr (Twins.rep (Joined.unrank (258 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,259,.inr (259 : Fin 828),.inr (Twins.rep (Joined.unrank (259 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,260,.inr (260 : Fin 828),.inr (Twins.rep (Joined.unrank (260 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,261,.inr (261 : Fin 828),.inr (Twins.rep (Joined.unrank (261 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,262,.inr (262 : Fin 828),.inr (Twins.rep (Joined.unrank (262 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,263,.inr (263 : Fin 828),.inr (Twins.rep (Joined.unrank (263 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,264,.inr (264 : Fin 828),.inr (Twins.rep (Joined.unrank (264 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,265,.inr (265 : Fin 828),.inr (Twins.rep (Joined.unrank (265 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,266,.inr (266 : Fin 828),.inr (Twins.rep (Joined.unrank (266 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,267,.inr (267 : Fin 828),.inr (Twins.rep (Joined.unrank (267 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,268,.inr (268 : Fin 828),.inr (Twins.rep (Joined.unrank (268 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,269,.inr (269 : Fin 828),.inr (Twins.rep (Joined.unrank (269 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,270,.inr (270 : Fin 828),.inr (Twins.rep (Joined.unrank (270 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,271,.inr (271 : Fin 828),.inr (Twins.rep (Joined.unrank (271 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,272,.inr (272 : Fin 828),.inr (Twins.rep (Joined.unrank (272 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,273,.inr (273 : Fin 828),.inr (Twins.rep (Joined.unrank (273 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,274,.inr (274 : Fin 828),.inr (Twins.rep (Joined.unrank (274 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,275,.inr (275 : Fin 828),.inr (Twins.rep (Joined.unrank (275 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,276,.inr (276 : Fin 828),.inr (Twins.rep (Joined.unrank (276 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,277,.inr (277 : Fin 828),.inr (Twins.rep (Joined.unrank (277 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,278,.inr (278 : Fin 828),.inr (Twins.rep (Joined.unrank (278 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,279,.inr (279 : Fin 828),.inr (Twins.rep (Joined.unrank (279 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,280,.inr (280 : Fin 828),.inr (Twins.rep (Joined.unrank (280 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,281,.inr (281 : Fin 828),.inr (Twins.rep (Joined.unrank (281 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,282,.inr (282 : Fin 828),.inr (Twins.rep (Joined.unrank (282 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,283,.inr (283 : Fin 828),.inr (Twins.rep (Joined.unrank (283 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,284,.inr (284 : Fin 828),.inr (Twins.rep (Joined.unrank (284 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,285,.inr (285 : Fin 828),.inr (Twins.rep (Joined.unrank (285 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,286,.inr (286 : Fin 828),.inr (Twins.rep (Joined.unrank (286 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,287,.inr (287 : Fin 828),.inr (Twins.rep (Joined.unrank (287 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,288,.inr (288 : Fin 828),.inr (Twins.rep (Joined.unrank (288 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,289,.inr (289 : Fin 828),.inr (Twins.rep (Joined.unrank (289 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,290,.inr (290 : Fin 828),.inr (Twins.rep (Joined.unrank (290 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,291,.inr (291 : Fin 828),.inr (Twins.rep (Joined.unrank (291 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,292,.inr (292 : Fin 828),.inr (Twins.rep (Joined.unrank (292 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,293,.inr (293 : Fin 828),.inr (Twins.rep (Joined.unrank (293 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,294,.inr (294 : Fin 828),.inr (Twins.rep (Joined.unrank (294 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,295,.inr (295 : Fin 828),.inr (Twins.rep (Joined.unrank (295 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,296,.inr (296 : Fin 828),.inr (Twins.rep (Joined.unrank (296 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,297,.inr (297 : Fin 828),.inr (Twins.rep (Joined.unrank (297 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,298,.inr (298 : Fin 828),.inr (Twins.rep (Joined.unrank (298 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,299,.inr (299 : Fin 828),.inr (Twins.rep (Joined.unrank (299 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,300,.inr (300 : Fin 828),.inr (Twins.rep (Joined.unrank (300 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,301,.inr (301 : Fin 828),.inr (Twins.rep (Joined.unrank (301 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,302,.inr (302 : Fin 828),.inr (Twins.rep (Joined.unrank (302 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,303,.inr (303 : Fin 828),.inr (Twins.rep (Joined.unrank (303 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,304,.inr (304 : Fin 828),.inr (Twins.rep (Joined.unrank (304 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,305,.inr (305 : Fin 828),.inr (Twins.rep (Joined.unrank (305 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,306,.inr (306 : Fin 828),.inr (Twins.rep (Joined.unrank (306 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,307,.inr (307 : Fin 828),.inr (Twins.rep (Joined.unrank (307 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,308,.inr (308 : Fin 828),.inr (Twins.rep (Joined.unrank (308 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,309,.inr (309 : Fin 828),.inr (Twins.rep (Joined.unrank (309 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,310,.inr (310 : Fin 828),.inr (Twins.rep (Joined.unrank (310 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,311,.inr (311 : Fin 828),.inr (Twins.rep (Joined.unrank (311 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,312,.inr (312 : Fin 828),.inr (Twins.rep (Joined.unrank (312 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,313,.inr (313 : Fin 828),.inr (Twins.rep (Joined.unrank (313 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,314,.inr (314 : Fin 828),.inr (Twins.rep (Joined.unrank (314 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,315,.inr (315 : Fin 828),.inr (Twins.rep (Joined.unrank (315 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,316,.inr (316 : Fin 828),.inr (Twins.rep (Joined.unrank (316 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,317,.inr (317 : Fin 828),.inr (Twins.rep (Joined.unrank (317 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,318,.inr (318 : Fin 828),.inr (Twins.rep (Joined.unrank (318 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,319,.inr (319 : Fin 828),.inr (Twins.rep (Joined.unrank (319 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,320,.inr (320 : Fin 828),.inr (Twins.rep (Joined.unrank (320 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,321,.inr (321 : Fin 828),.inr (Twins.rep (Joined.unrank (321 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,322,.inr (322 : Fin 828),.inr (Twins.rep (Joined.unrank (322 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,323,.inr (323 : Fin 828),.inr (Twins.rep (Joined.unrank (323 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,324,.inr (324 : Fin 828),.inr (Twins.rep (Joined.unrank (324 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,325,.inr (325 : Fin 828),.inr (Twins.rep (Joined.unrank (325 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,326,.inr (326 : Fin 828),.inr (Twins.rep (Joined.unrank (326 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,327,.inr (327 : Fin 828),.inr (Twins.rep (Joined.unrank (327 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,328,.inr (328 : Fin 828),.inr (Twins.rep (Joined.unrank (328 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,329,.inr (329 : Fin 828),.inr (Twins.rep (Joined.unrank (329 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,330,.inr (330 : Fin 828),.inr (Twins.rep (Joined.unrank (330 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,331,.inr (331 : Fin 828),.inr (Twins.rep (Joined.unrank (331 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,332,.inr (332 : Fin 828),.inr (Twins.rep (Joined.unrank (332 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,333,.inr (333 : Fin 828),.inr (Twins.rep (Joined.unrank (333 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,334,.inr (334 : Fin 828),.inr (Twins.rep (Joined.unrank (334 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,335,.inr (335 : Fin 828),.inr (Twins.rep (Joined.unrank (335 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,336,.inr (336 : Fin 828),.inr (Twins.rep (Joined.unrank (336 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,337,.inr (337 : Fin 828),.inr (Twins.rep (Joined.unrank (337 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,338,.inr (338 : Fin 828),.inr (Twins.rep (Joined.unrank (338 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,339,.inr (339 : Fin 828),.inr (Twins.rep (Joined.unrank (339 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,340,.inr (340 : Fin 828),.inr (Twins.rep (Joined.unrank (340 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,341,.inr (341 : Fin 828),.inr (Twins.rep (Joined.unrank (341 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,342,.inr (342 : Fin 828),.inr (Twins.rep (Joined.unrank (342 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,343,.inr (343 : Fin 828),.inr (Twins.rep (Joined.unrank (343 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,344,.inr (344 : Fin 828),.inr (Twins.rep (Joined.unrank (344 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,345,.inr (345 : Fin 828),.inr (Twins.rep (Joined.unrank (345 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,346,.inr (346 : Fin 828),.inr (Twins.rep (Joined.unrank (346 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,347,.inr (347 : Fin 828),.inr (Twins.rep (Joined.unrank (347 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,348,.inr (348 : Fin 828),.inr (Twins.rep (Joined.unrank (348 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,349,.inr (349 : Fin 828),.inr (Twins.rep (Joined.unrank (349 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,350,.inr (350 : Fin 828),.inr (Twins.rep (Joined.unrank (350 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,351,.inr (351 : Fin 828),.inr (Twins.rep (Joined.unrank (351 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,352,.inr (352 : Fin 828),.inr (Twins.rep (Joined.unrank (352 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,353,.inr (353 : Fin 828),.inr (Twins.rep (Joined.unrank (353 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,354,.inr (354 : Fin 828),.inr (Twins.rep (Joined.unrank (354 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,355,.inr (355 : Fin 828),.inr (Twins.rep (Joined.unrank (355 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,356,.inr (356 : Fin 828),.inr (Twins.rep (Joined.unrank (356 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,357,.inr (357 : Fin 828),.inr (Twins.rep (Joined.unrank (357 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,358,.inr (358 : Fin 828),.inr (Twins.rep (Joined.unrank (358 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,359,.inr (359 : Fin 828),.inr (Twins.rep (Joined.unrank (359 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,360,.inr (360 : Fin 828),.inr (Twins.rep (Joined.unrank (360 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,361,.inr (361 : Fin 828),.inr (Twins.rep (Joined.unrank (361 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,362,.inr (362 : Fin 828),.inr (Twins.rep (Joined.unrank (362 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,363,.inr (363 : Fin 828),.inr (Twins.rep (Joined.unrank (363 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,364,.inr (364 : Fin 828),.inr (Twins.rep (Joined.unrank (364 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,365,.inr (365 : Fin 828),.inr (Twins.rep (Joined.unrank (365 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,366,.inr (366 : Fin 828),.inr (Twins.rep (Joined.unrank (366 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,367,.inr (367 : Fin 828),.inr (Twins.rep (Joined.unrank (367 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,368,.inr (368 : Fin 828),.inr (Twins.rep (Joined.unrank (368 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,369,.inr (369 : Fin 828),.inr (Twins.rep (Joined.unrank (369 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,370,.inr (370 : Fin 828),.inr (Twins.rep (Joined.unrank (370 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,371,.inr (371 : Fin 828),.inr (Twins.rep (Joined.unrank (371 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,372,.inr (372 : Fin 828),.inr (Twins.rep (Joined.unrank (372 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,373,.inr (373 : Fin 828),.inr (Twins.rep (Joined.unrank (373 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,374,.inr (374 : Fin 828),.inr (Twins.rep (Joined.unrank (374 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,375,.inr (375 : Fin 828),.inr (Twins.rep (Joined.unrank (375 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,376,.inr (376 : Fin 828),.inr (Twins.rep (Joined.unrank (376 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,377,.inr (377 : Fin 828),.inr (Twins.rep (Joined.unrank (377 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,378,.inr (378 : Fin 828),.inr (Twins.rep (Joined.unrank (378 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,379,.inr (379 : Fin 828),.inr (Twins.rep (Joined.unrank (379 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,380,.inr (380 : Fin 828),.inr (Twins.rep (Joined.unrank (380 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,381,.inr (381 : Fin 828),.inr (Twins.rep (Joined.unrank (381 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,382,.inr (382 : Fin 828),.inr (Twins.rep (Joined.unrank (382 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,383,.inr (383 : Fin 828),.inr (Twins.rep (Joined.unrank (383 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,384,.inr (384 : Fin 828),.inr (Twins.rep (Joined.unrank (384 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,385,.inr (385 : Fin 828),.inr (Twins.rep (Joined.unrank (385 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,386,.inr (386 : Fin 828),.inr (Twins.rep (Joined.unrank (386 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,387,.inr (387 : Fin 828),.inr (Twins.rep (Joined.unrank (387 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,388,.inr (388 : Fin 828),.inr (Twins.rep (Joined.unrank (388 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,389,.inr (389 : Fin 828),.inr (Twins.rep (Joined.unrank (389 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,390,.inr (390 : Fin 828),.inr (Twins.rep (Joined.unrank (390 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,391,.inr (391 : Fin 828),.inr (Twins.rep (Joined.unrank (391 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,392,.inr (392 : Fin 828),.inr (Twins.rep (Joined.unrank (392 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,393,.inr (393 : Fin 828),.inr (Twins.rep (Joined.unrank (393 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,394,.inr (394 : Fin 828),.inr (Twins.rep (Joined.unrank (394 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,395,.inr (395 : Fin 828),.inr (Twins.rep (Joined.unrank (395 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,396,.inr (396 : Fin 828),.inr (Twins.rep (Joined.unrank (396 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,397,.inr (397 : Fin 828),.inr (Twins.rep (Joined.unrank (397 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,398,.inr (398 : Fin 828),.inr (Twins.rep (Joined.unrank (398 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,399,.inr (399 : Fin 828),.inr (Twins.rep (Joined.unrank (399 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,400,.inr (400 : Fin 828),.inr (Twins.rep (Joined.unrank (400 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,401,.inr (401 : Fin 828),.inr (Twins.rep (Joined.unrank (401 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,402,.inr (402 : Fin 828),.inr (Twins.rep (Joined.unrank (402 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,403,.inr (403 : Fin 828),.inr (Twins.rep (Joined.unrank (403 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,404,.inr (404 : Fin 828),.inr (Twins.rep (Joined.unrank (404 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,405,.inr (405 : Fin 828),.inr (Twins.rep (Joined.unrank (405 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,406,.inr (406 : Fin 828),.inr (Twins.rep (Joined.unrank (406 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,407,.inr (407 : Fin 828),.inr (Twins.rep (Joined.unrank (407 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,408,.inr (408 : Fin 828),.inr (Twins.rep (Joined.unrank (408 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,409,.inr (409 : Fin 828),.inr (Twins.rep (Joined.unrank (409 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,410,.inr (410 : Fin 828),.inr (Twins.rep (Joined.unrank (410 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,411,.inr (411 : Fin 828),.inr (Twins.rep (Joined.unrank (411 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,412,.inr (412 : Fin 828),.inr (Twins.rep (Joined.unrank (412 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,413,.inr (413 : Fin 828),.inr (Twins.rep (Joined.unrank (413 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,414,.inr (414 : Fin 828),.inr (Twins.rep (Joined.unrank (414 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,415,.inr (415 : Fin 828),.inr (Twins.rep (Joined.unrank (415 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,416,.inr (416 : Fin 828),.inr (Twins.rep (Joined.unrank (416 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,417,.inr (417 : Fin 828),.inr (Twins.rep (Joined.unrank (417 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,418,.inr (418 : Fin 828),.inr (Twins.rep (Joined.unrank (418 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,419,.inr (419 : Fin 828),.inr (Twins.rep (Joined.unrank (419 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,420,.inr (420 : Fin 828),.inr (Twins.rep (Joined.unrank (420 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,421,.inr (421 : Fin 828),.inr (Twins.rep (Joined.unrank (421 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,422,.inr (422 : Fin 828),.inr (Twins.rep (Joined.unrank (422 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,423,.inr (423 : Fin 828),.inr (Twins.rep (Joined.unrank (423 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,424,.inr (424 : Fin 828),.inr (Twins.rep (Joined.unrank (424 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,425,.inr (425 : Fin 828),.inr (Twins.rep (Joined.unrank (425 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,426,.inr (426 : Fin 828),.inr (Twins.rep (Joined.unrank (426 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,427,.inr (427 : Fin 828),.inr (Twins.rep (Joined.unrank (427 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,428,.inr (428 : Fin 828),.inr (Twins.rep (Joined.unrank (428 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,429,.inr (429 : Fin 828),.inr (Twins.rep (Joined.unrank (429 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,430,.inr (430 : Fin 828),.inr (Twins.rep (Joined.unrank (430 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,431,.inr (431 : Fin 828),.inr (Twins.rep (Joined.unrank (431 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,432,.inr (432 : Fin 828),.inr (Twins.rep (Joined.unrank (432 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,433,.inr (433 : Fin 828),.inr (Twins.rep (Joined.unrank (433 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,434,.inr (434 : Fin 828),.inr (Twins.rep (Joined.unrank (434 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,435,.inr (435 : Fin 828),.inr (Twins.rep (Joined.unrank (435 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,436,.inr (436 : Fin 828),.inr (Twins.rep (Joined.unrank (436 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,437,.inr (437 : Fin 828),.inr (Twins.rep (Joined.unrank (437 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,438,.inr (438 : Fin 828),.inr (Twins.rep (Joined.unrank (438 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,439,.inr (439 : Fin 828),.inr (Twins.rep (Joined.unrank (439 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,440,.inr (440 : Fin 828),.inr (Twins.rep (Joined.unrank (440 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,441,.inr (441 : Fin 828),.inr (Twins.rep (Joined.unrank (441 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,442,.inr (442 : Fin 828),.inr (Twins.rep (Joined.unrank (442 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,443,.inr (443 : Fin 828),.inr (Twins.rep (Joined.unrank (443 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,444,.inr (444 : Fin 828),.inr (Twins.rep (Joined.unrank (444 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,445,.inr (445 : Fin 828),.inr (Twins.rep (Joined.unrank (445 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,446,.inr (446 : Fin 828),.inr (Twins.rep (Joined.unrank (446 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,447,.inr (447 : Fin 828),.inr (Twins.rep (Joined.unrank (447 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,448,.inr (448 : Fin 828),.inr (Twins.rep (Joined.unrank (448 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,449,.inr (449 : Fin 828),.inr (Twins.rep (Joined.unrank (449 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,450,.inr (450 : Fin 828),.inr (Twins.rep (Joined.unrank (450 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,451,.inr (451 : Fin 828),.inr (Twins.rep (Joined.unrank (451 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,452,.inr (452 : Fin 828),.inr (Twins.rep (Joined.unrank (452 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,453,.inr (453 : Fin 828),.inr (Twins.rep (Joined.unrank (453 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,454,.inr (454 : Fin 828),.inr (Twins.rep (Joined.unrank (454 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,455,.inr (455 : Fin 828),.inr (Twins.rep (Joined.unrank (455 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,456,.inr (456 : Fin 828),.inr (Twins.rep (Joined.unrank (456 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,457,.inr (457 : Fin 828),.inr (Twins.rep (Joined.unrank (457 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,458,.inr (458 : Fin 828),.inr (Twins.rep (Joined.unrank (458 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,459,.inr (459 : Fin 828),.inr (Twins.rep (Joined.unrank (459 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,460,.inr (460 : Fin 828),.inr (Twins.rep (Joined.unrank (460 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,461,.inr (461 : Fin 828),.inr (Twins.rep (Joined.unrank (461 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,462,.inr (462 : Fin 828),.inr (Twins.rep (Joined.unrank (462 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,463,.inr (463 : Fin 828),.inr (Twins.rep (Joined.unrank (463 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,464,.inr (464 : Fin 828),.inr (Twins.rep (Joined.unrank (464 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,465,.inr (465 : Fin 828),.inr (Twins.rep (Joined.unrank (465 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,466,.inr (466 : Fin 828),.inr (Twins.rep (Joined.unrank (466 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,467,.inr (467 : Fin 828),.inr (Twins.rep (Joined.unrank (467 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,468,.inr (468 : Fin 828),.inr (Twins.rep (Joined.unrank (468 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,469,.inr (469 : Fin 828),.inr (Twins.rep (Joined.unrank (469 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,470,.inr (470 : Fin 828),.inr (Twins.rep (Joined.unrank (470 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,471,.inr (471 : Fin 828),.inr (Twins.rep (Joined.unrank (471 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,472,.inr (472 : Fin 828),.inr (Twins.rep (Joined.unrank (472 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,473,.inr (473 : Fin 828),.inr (Twins.rep (Joined.unrank (473 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,474,.inr (474 : Fin 828),.inr (Twins.rep (Joined.unrank (474 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,475,.inr (475 : Fin 828),.inr (Twins.rep (Joined.unrank (475 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,476,.inr (476 : Fin 828),.inr (Twins.rep (Joined.unrank (476 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,477,.inr (477 : Fin 828),.inr (Twins.rep (Joined.unrank (477 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,478,.inr (478 : Fin 828),.inr (Twins.rep (Joined.unrank (478 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,479,.inr (479 : Fin 828),.inr (Twins.rep (Joined.unrank (479 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,480,.inr (480 : Fin 828),.inr (Twins.rep (Joined.unrank (480 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,481,.inr (481 : Fin 828),.inr (Twins.rep (Joined.unrank (481 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,482,.inr (482 : Fin 828),.inr (Twins.rep (Joined.unrank (482 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,483,.inr (483 : Fin 828),.inr (Twins.rep (Joined.unrank (483 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,484,.inr (484 : Fin 828),.inr (Twins.rep (Joined.unrank (484 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,485,.inr (485 : Fin 828),.inr (Twins.rep (Joined.unrank (485 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,486,.inr (486 : Fin 828),.inr (Twins.rep (Joined.unrank (486 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,487,.inr (487 : Fin 828),.inr (Twins.rep (Joined.unrank (487 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,488,.inr (488 : Fin 828),.inr (Twins.rep (Joined.unrank (488 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,489,.inr (489 : Fin 828),.inr (Twins.rep (Joined.unrank (489 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,490,.inr (490 : Fin 828),.inr (Twins.rep (Joined.unrank (490 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,491,.inr (491 : Fin 828),.inr (Twins.rep (Joined.unrank (491 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,492,.inr (492 : Fin 828),.inr (Twins.rep (Joined.unrank (492 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,493,.inr (493 : Fin 828),.inr (Twins.rep (Joined.unrank (493 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,494,.inr (494 : Fin 828),.inr (Twins.rep (Joined.unrank (494 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,495,.inr (495 : Fin 828),.inr (Twins.rep (Joined.unrank (495 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,496,.inr (496 : Fin 828),.inr (Twins.rep (Joined.unrank (496 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,497,.inr (497 : Fin 828),.inr (Twins.rep (Joined.unrank (497 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,498,.inr (498 : Fin 828),.inr (Twins.rep (Joined.unrank (498 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,499,.inr (499 : Fin 828),.inr (Twins.rep (Joined.unrank (499 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,500,.inr (500 : Fin 828),.inr (Twins.rep (Joined.unrank (500 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,501,.inr (501 : Fin 828),.inr (Twins.rep (Joined.unrank (501 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,502,.inr (502 : Fin 828),.inr (Twins.rep (Joined.unrank (502 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,503,.inr (503 : Fin 828),.inr (Twins.rep (Joined.unrank (503 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,504,.inr (504 : Fin 828),.inr (Twins.rep (Joined.unrank (504 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,505,.inr (505 : Fin 828),.inr (Twins.rep (Joined.unrank (505 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,506,.inr (506 : Fin 828),.inr (Twins.rep (Joined.unrank (506 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,507,.inr (507 : Fin 828),.inr (Twins.rep (Joined.unrank (507 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,508,.inr (508 : Fin 828),.inr (Twins.rep (Joined.unrank (508 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,509,.inr (509 : Fin 828),.inr (Twins.rep (Joined.unrank (509 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,510,.inr (510 : Fin 828),.inr (Twins.rep (Joined.unrank (510 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,511,.inr (511 : Fin 828),.inr (Twins.rep (Joined.unrank (511 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,512,.inr (512 : Fin 828),.inr (Twins.rep (Joined.unrank (512 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,513,.inr (513 : Fin 828),.inr (Twins.rep (Joined.unrank (513 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,514,.inr (514 : Fin 828),.inr (Twins.rep (Joined.unrank (514 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,515,.inr (515 : Fin 828),.inr (Twins.rep (Joined.unrank (515 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,516,.inr (516 : Fin 828),.inr (Twins.rep (Joined.unrank (516 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,517,.inr (517 : Fin 828),.inr (Twins.rep (Joined.unrank (517 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,518,.inr (518 : Fin 828),.inr (Twins.rep (Joined.unrank (518 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,519,.inr (519 : Fin 828),.inr (Twins.rep (Joined.unrank (519 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,520,.inr (520 : Fin 828),.inr (Twins.rep (Joined.unrank (520 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,521,.inr (521 : Fin 828),.inr (Twins.rep (Joined.unrank (521 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,522,.inr (522 : Fin 828),.inr (Twins.rep (Joined.unrank (522 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,523,.inr (523 : Fin 828),.inr (Twins.rep (Joined.unrank (523 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,524,.inr (524 : Fin 828),.inr (Twins.rep (Joined.unrank (524 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,525,.inr (525 : Fin 828),.inr (Twins.rep (Joined.unrank (525 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,526,.inr (526 : Fin 828),.inr (Twins.rep (Joined.unrank (526 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,527,.inr (527 : Fin 828),.inr (Twins.rep (Joined.unrank (527 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,528,.inr (528 : Fin 828),.inr (Twins.rep (Joined.unrank (528 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,529,.inr (529 : Fin 828),.inr (Twins.rep (Joined.unrank (529 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,530,.inr (530 : Fin 828),.inr (Twins.rep (Joined.unrank (530 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,531,.inr (531 : Fin 828),.inr (Twins.rep (Joined.unrank (531 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,532,.inr (532 : Fin 828),.inr (Twins.rep (Joined.unrank (532 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,533,.inr (533 : Fin 828),.inr (Twins.rep (Joined.unrank (533 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,534,.inr (534 : Fin 828),.inr (Twins.rep (Joined.unrank (534 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,535,.inr (535 : Fin 828),.inr (Twins.rep (Joined.unrank (535 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,536,.inr (536 : Fin 828),.inr (Twins.rep (Joined.unrank (536 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,537,.inr (537 : Fin 828),.inr (Twins.rep (Joined.unrank (537 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,538,.inr (538 : Fin 828),.inr (Twins.rep (Joined.unrank (538 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,539,.inr (539 : Fin 828),.inr (Twins.rep (Joined.unrank (539 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,540,.inr (540 : Fin 828),.inr (Twins.rep (Joined.unrank (540 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,541,.inr (541 : Fin 828),.inr (Twins.rep (Joined.unrank (541 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,542,.inr (542 : Fin 828),.inr (Twins.rep (Joined.unrank (542 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,543,.inr (543 : Fin 828),.inr (Twins.rep (Joined.unrank (543 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,544,.inr (544 : Fin 828),.inr (Twins.rep (Joined.unrank (544 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,545,.inr (545 : Fin 828),.inr (Twins.rep (Joined.unrank (545 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,546,.inr (546 : Fin 828),.inr (Twins.rep (Joined.unrank (546 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,547,.inr (547 : Fin 828),.inr (Twins.rep (Joined.unrank (547 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,548,.inr (548 : Fin 828),.inr (Twins.rep (Joined.unrank (548 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,549,.inr (549 : Fin 828),.inr (Twins.rep (Joined.unrank (549 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,550,.inr (550 : Fin 828),.inr (Twins.rep (Joined.unrank (550 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,551,.inr (551 : Fin 828),.inr (Twins.rep (Joined.unrank (551 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,552,.inr (552 : Fin 828),.inr (Twins.rep (Joined.unrank (552 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,553,.inr (553 : Fin 828),.inr (Twins.rep (Joined.unrank (553 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,554,.inr (554 : Fin 828),.inr (Twins.rep (Joined.unrank (554 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,555,.inr (555 : Fin 828),.inr (Twins.rep (Joined.unrank (555 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,556,.inr (556 : Fin 828),.inr (Twins.rep (Joined.unrank (556 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,557,.inr (557 : Fin 828),.inr (Twins.rep (Joined.unrank (557 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,558,.inr (558 : Fin 828),.inr (Twins.rep (Joined.unrank (558 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,559,.inr (559 : Fin 828),.inr (Twins.rep (Joined.unrank (559 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,560,.inr (560 : Fin 828),.inr (Twins.rep (Joined.unrank (560 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,561,.inr (561 : Fin 828),.inr (Twins.rep (Joined.unrank (561 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,562,.inr (562 : Fin 828),.inr (Twins.rep (Joined.unrank (562 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,563,.inr (563 : Fin 828),.inr (Twins.rep (Joined.unrank (563 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,564,.inr (564 : Fin 828),.inr (Twins.rep (Joined.unrank (564 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,565,.inr (565 : Fin 828),.inr (Twins.rep (Joined.unrank (565 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,566,.inr (566 : Fin 828),.inr (Twins.rep (Joined.unrank (566 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,567,.inr (567 : Fin 828),.inr (Twins.rep (Joined.unrank (567 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,568,.inr (568 : Fin 828),.inr (Twins.rep (Joined.unrank (568 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,569,.inr (569 : Fin 828),.inr (Twins.rep (Joined.unrank (569 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,570,.inr (570 : Fin 828),.inr (Twins.rep (Joined.unrank (570 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,571,.inr (571 : Fin 828),.inr (Twins.rep (Joined.unrank (571 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,572,.inr (572 : Fin 828),.inr (Twins.rep (Joined.unrank (572 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,573,.inr (573 : Fin 828),.inr (Twins.rep (Joined.unrank (573 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,574,.inr (574 : Fin 828),.inr (Twins.rep (Joined.unrank (574 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,575,.inr (575 : Fin 828),.inr (Twins.rep (Joined.unrank (575 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,576,.inr (576 : Fin 828),.inr (Twins.rep (Joined.unrank (576 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,577,.inr (577 : Fin 828),.inr (Twins.rep (Joined.unrank (577 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,578,.inr (578 : Fin 828),.inr (Twins.rep (Joined.unrank (578 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,579,.inr (579 : Fin 828),.inr (Twins.rep (Joined.unrank (579 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,580,.inr (580 : Fin 828),.inr (Twins.rep (Joined.unrank (580 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,581,.inr (581 : Fin 828),.inr (Twins.rep (Joined.unrank (581 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,582,.inr (582 : Fin 828),.inr (Twins.rep (Joined.unrank (582 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,583,.inr (583 : Fin 828),.inr (Twins.rep (Joined.unrank (583 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,584,.inr (584 : Fin 828),.inr (Twins.rep (Joined.unrank (584 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,585,.inr (585 : Fin 828),.inr (Twins.rep (Joined.unrank (585 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,586,.inr (586 : Fin 828),.inr (Twins.rep (Joined.unrank (586 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,587,.inr (587 : Fin 828),.inr (Twins.rep (Joined.unrank (587 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,588,.inr (588 : Fin 828),.inr (Twins.rep (Joined.unrank (588 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,589,.inr (589 : Fin 828),.inr (Twins.rep (Joined.unrank (589 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,590,.inr (590 : Fin 828),.inr (Twins.rep (Joined.unrank (590 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,591,.inr (591 : Fin 828),.inr (Twins.rep (Joined.unrank (591 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,592,.inr (592 : Fin 828),.inr (Twins.rep (Joined.unrank (592 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,593,.inr (593 : Fin 828),.inr (Twins.rep (Joined.unrank (593 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,594,.inr (594 : Fin 828),.inr (Twins.rep (Joined.unrank (594 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,595,.inr (595 : Fin 828),.inr (Twins.rep (Joined.unrank (595 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,596,.inr (596 : Fin 828),.inr (Twins.rep (Joined.unrank (596 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,597,.inr (597 : Fin 828),.inr (Twins.rep (Joined.unrank (597 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,598,.inr (598 : Fin 828),.inr (Twins.rep (Joined.unrank (598 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,599,.inr (599 : Fin 828),.inr (Twins.rep (Joined.unrank (599 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,600,.inr (600 : Fin 828),.inr (Twins.rep (Joined.unrank (600 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,601,.inr (601 : Fin 828),.inr (Twins.rep (Joined.unrank (601 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,602,.inr (602 : Fin 828),.inr (Twins.rep (Joined.unrank (602 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,603,.inr (603 : Fin 828),.inr (Twins.rep (Joined.unrank (603 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,604,.inr (604 : Fin 828),.inr (Twins.rep (Joined.unrank (604 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,605,.inr (605 : Fin 828),.inr (Twins.rep (Joined.unrank (605 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,606,.inr (606 : Fin 828),.inr (Twins.rep (Joined.unrank (606 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,607,.inr (607 : Fin 828),.inr (Twins.rep (Joined.unrank (607 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,608,.inr (608 : Fin 828),.inr (Twins.rep (Joined.unrank (608 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,609,.inr (609 : Fin 828),.inr (Twins.rep (Joined.unrank (609 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,610,.inr (610 : Fin 828),.inr (Twins.rep (Joined.unrank (610 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,611,.inr (611 : Fin 828),.inr (Twins.rep (Joined.unrank (611 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,612,.inr (612 : Fin 828),.inr (Twins.rep (Joined.unrank (612 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,613,.inr (613 : Fin 828),.inr (Twins.rep (Joined.unrank (613 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,614,.inr (614 : Fin 828),.inr (Twins.rep (Joined.unrank (614 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,615,.inr (615 : Fin 828),.inr (Twins.rep (Joined.unrank (615 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,616,.inr (616 : Fin 828),.inr (Twins.rep (Joined.unrank (616 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,617,.inr (617 : Fin 828),.inr (Twins.rep (Joined.unrank (617 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,618,.inr (618 : Fin 828),.inr (Twins.rep (Joined.unrank (618 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,619,.inr (619 : Fin 828),.inr (Twins.rep (Joined.unrank (619 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,620,.inr (620 : Fin 828),.inr (Twins.rep (Joined.unrank (620 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,621,.inr (621 : Fin 828),.inr (Twins.rep (Joined.unrank (621 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,622,.inr (622 : Fin 828),.inr (Twins.rep (Joined.unrank (622 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,623,.inr (623 : Fin 828),.inr (Twins.rep (Joined.unrank (623 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,624,.inr (624 : Fin 828),.inr (Twins.rep (Joined.unrank (624 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,625,.inr (625 : Fin 828),.inr (Twins.rep (Joined.unrank (625 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,626,.inr (626 : Fin 828),.inr (Twins.rep (Joined.unrank (626 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,627,.inr (627 : Fin 828),.inr (Twins.rep (Joined.unrank (627 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,628,.inr (628 : Fin 828),.inr (Twins.rep (Joined.unrank (628 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,629,.inr (629 : Fin 828),.inr (Twins.rep (Joined.unrank (629 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,630,.inr (630 : Fin 828),.inr (Twins.rep (Joined.unrank (630 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,631,.inr (631 : Fin 828),.inr (Twins.rep (Joined.unrank (631 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,632,.inr (632 : Fin 828),.inr (Twins.rep (Joined.unrank (632 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,633,.inr (633 : Fin 828),.inr (Twins.rep (Joined.unrank (633 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,634,.inr (634 : Fin 828),.inr (Twins.rep (Joined.unrank (634 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,635,.inr (635 : Fin 828),.inr (Twins.rep (Joined.unrank (635 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,636,.inr (636 : Fin 828),.inr (Twins.rep (Joined.unrank (636 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,637,.inr (637 : Fin 828),.inr (Twins.rep (Joined.unrank (637 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,638,.inr (638 : Fin 828),.inr (Twins.rep (Joined.unrank (638 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,639,.inr (639 : Fin 828),.inr (Twins.rep (Joined.unrank (639 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,640,.inr (640 : Fin 828),.inr (Twins.rep (Joined.unrank (640 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,641,.inr (641 : Fin 828),.inr (Twins.rep (Joined.unrank (641 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,642,.inr (642 : Fin 828),.inr (Twins.rep (Joined.unrank (642 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,643,.inr (643 : Fin 828),.inr (Twins.rep (Joined.unrank (643 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,644,.inr (644 : Fin 828),.inr (Twins.rep (Joined.unrank (644 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,645,.inr (645 : Fin 828),.inr (Twins.rep (Joined.unrank (645 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,646,.inr (646 : Fin 828),.inr (Twins.rep (Joined.unrank (646 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,647,.inr (647 : Fin 828),.inr (Twins.rep (Joined.unrank (647 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,648,.inr (648 : Fin 828),.inr (Twins.rep (Joined.unrank (648 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,649,.inr (649 : Fin 828),.inr (Twins.rep (Joined.unrank (649 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,650,.inr (650 : Fin 828),.inr (Twins.rep (Joined.unrank (650 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,651,.inr (651 : Fin 828),.inr (Twins.rep (Joined.unrank (651 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,652,.inr (652 : Fin 828),.inr (Twins.rep (Joined.unrank (652 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,653,.inr (653 : Fin 828),.inr (Twins.rep (Joined.unrank (653 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,654,.inr (654 : Fin 828),.inr (Twins.rep (Joined.unrank (654 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,655,.inr (655 : Fin 828),.inr (Twins.rep (Joined.unrank (655 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,656,.inr (656 : Fin 828),.inr (Twins.rep (Joined.unrank (656 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,657,.inr (657 : Fin 828),.inr (Twins.rep (Joined.unrank (657 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,658,.inr (658 : Fin 828),.inr (Twins.rep (Joined.unrank (658 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,659,.inr (659 : Fin 828),.inr (Twins.rep (Joined.unrank (659 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,660,.inr (660 : Fin 828),.inr (Twins.rep (Joined.unrank (660 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,661,.inr (661 : Fin 828),.inr (Twins.rep (Joined.unrank (661 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,662,.inr (662 : Fin 828),.inr (Twins.rep (Joined.unrank (662 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,663,.inr (663 : Fin 828),.inr (Twins.rep (Joined.unrank (663 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,664,.inr (664 : Fin 828),.inr (Twins.rep (Joined.unrank (664 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,665,.inr (665 : Fin 828),.inr (Twins.rep (Joined.unrank (665 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,666,.inr (666 : Fin 828),.inr (Twins.rep (Joined.unrank (666 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,667,.inr (667 : Fin 828),.inr (Twins.rep (Joined.unrank (667 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,668,.inr (668 : Fin 828),.inr (Twins.rep (Joined.unrank (668 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,669,.inr (669 : Fin 828),.inr (Twins.rep (Joined.unrank (669 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,670,.inr (670 : Fin 828),.inr (Twins.rep (Joined.unrank (670 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,671,.inr (671 : Fin 828),.inr (Twins.rep (Joined.unrank (671 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,672,.inr (672 : Fin 828),.inr (Twins.rep (Joined.unrank (672 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,673,.inr (673 : Fin 828),.inr (Twins.rep (Joined.unrank (673 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,674,.inr (674 : Fin 828),.inr (Twins.rep (Joined.unrank (674 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,675,.inr (675 : Fin 828),.inr (Twins.rep (Joined.unrank (675 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,676,.inr (676 : Fin 828),.inr (Twins.rep (Joined.unrank (676 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,677,.inr (677 : Fin 828),.inr (Twins.rep (Joined.unrank (677 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,678,.inr (678 : Fin 828),.inr (Twins.rep (Joined.unrank (678 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,679,.inr (679 : Fin 828),.inr (Twins.rep (Joined.unrank (679 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,680,.inr (680 : Fin 828),.inr (Twins.rep (Joined.unrank (680 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,681,.inr (681 : Fin 828),.inr (Twins.rep (Joined.unrank (681 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,682,.inr (682 : Fin 828),.inr (Twins.rep (Joined.unrank (682 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,683,.inr (683 : Fin 828),.inr (Twins.rep (Joined.unrank (683 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,684,.inr (684 : Fin 828),.inr (Twins.rep (Joined.unrank (684 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,685,.inr (685 : Fin 828),.inr (Twins.rep (Joined.unrank (685 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,686,.inr (686 : Fin 828),.inr (Twins.rep (Joined.unrank (686 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,687,.inr (687 : Fin 828),.inr (Twins.rep (Joined.unrank (687 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,688,.inr (688 : Fin 828),.inr (Twins.rep (Joined.unrank (688 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,689,.inr (689 : Fin 828),.inr (Twins.rep (Joined.unrank (689 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,690,.inr (690 : Fin 828),.inr (Twins.rep (Joined.unrank (690 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,691,.inr (691 : Fin 828),.inr (Twins.rep (Joined.unrank (691 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,692,.inr (692 : Fin 828),.inr (Twins.rep (Joined.unrank (692 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,693,.inr (693 : Fin 828),.inr (Twins.rep (Joined.unrank (693 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,694,.inr (694 : Fin 828),.inr (Twins.rep (Joined.unrank (694 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,695,.inr (695 : Fin 828),.inr (Twins.rep (Joined.unrank (695 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,696,.inr (696 : Fin 828),.inr (Twins.rep (Joined.unrank (696 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,697,.inr (697 : Fin 828),.inr (Twins.rep (Joined.unrank (697 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,698,.inr (698 : Fin 828),.inr (Twins.rep (Joined.unrank (698 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,699,.inr (699 : Fin 828),.inr (Twins.rep (Joined.unrank (699 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,700,.inr (700 : Fin 828),.inr (Twins.rep (Joined.unrank (700 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,701,.inr (701 : Fin 828),.inr (Twins.rep (Joined.unrank (701 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,702,.inr (702 : Fin 828),.inr (Twins.rep (Joined.unrank (702 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,703,.inr (703 : Fin 828),.inr (Twins.rep (Joined.unrank (703 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,704,.inr (704 : Fin 828),.inr (Twins.rep (Joined.unrank (704 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,705,.inr (705 : Fin 828),.inr (Twins.rep (Joined.unrank (705 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,706,.inr (706 : Fin 828),.inr (Twins.rep (Joined.unrank (706 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,707,.inr (707 : Fin 828),.inr (Twins.rep (Joined.unrank (707 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,708,.inr (708 : Fin 828),.inr (Twins.rep (Joined.unrank (708 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,709,.inr (709 : Fin 828),.inr (Twins.rep (Joined.unrank (709 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,710,.inr (710 : Fin 828),.inr (Twins.rep (Joined.unrank (710 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,711,.inr (711 : Fin 828),.inr (Twins.rep (Joined.unrank (711 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,712,.inr (712 : Fin 828),.inr (Twins.rep (Joined.unrank (712 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,713,.inr (713 : Fin 828),.inr (Twins.rep (Joined.unrank (713 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,714,.inr (714 : Fin 828),.inr (Twins.rep (Joined.unrank (714 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,715,.inr (715 : Fin 828),.inr (Twins.rep (Joined.unrank (715 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,716,.inr (716 : Fin 828),.inr (Twins.rep (Joined.unrank (716 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,717,.inr (717 : Fin 828),.inr (Twins.rep (Joined.unrank (717 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,718,.inr (718 : Fin 828),.inr (Twins.rep (Joined.unrank (718 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,719,.inr (719 : Fin 828),.inr (Twins.rep (Joined.unrank (719 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,720,.inr (720 : Fin 828),.inr (Twins.rep (Joined.unrank (720 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,721,.inr (721 : Fin 828),.inr (Twins.rep (Joined.unrank (721 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,722,.inr (722 : Fin 828),.inr (Twins.rep (Joined.unrank (722 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,723,.inr (723 : Fin 828),.inr (Twins.rep (Joined.unrank (723 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,724,.inr (724 : Fin 828),.inr (Twins.rep (Joined.unrank (724 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,725,.inr (725 : Fin 828),.inr (Twins.rep (Joined.unrank (725 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,726,.inr (726 : Fin 828),.inr (Twins.rep (Joined.unrank (726 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,727,.inr (727 : Fin 828),.inr (Twins.rep (Joined.unrank (727 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,728,.inr (728 : Fin 828),.inr (Twins.rep (Joined.unrank (728 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,729,.inr (729 : Fin 828),.inr (Twins.rep (Joined.unrank (729 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,730,.inr (730 : Fin 828),.inr (Twins.rep (Joined.unrank (730 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,731,.inr (731 : Fin 828),.inr (Twins.rep (Joined.unrank (731 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,732,.inr (732 : Fin 828),.inr (Twins.rep (Joined.unrank (732 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,733,.inr (733 : Fin 828),.inr (Twins.rep (Joined.unrank (733 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,734,.inr (734 : Fin 828),.inr (Twins.rep (Joined.unrank (734 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,735,.inr (735 : Fin 828),.inr (Twins.rep (Joined.unrank (735 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,736,.inr (736 : Fin 828),.inr (Twins.rep (Joined.unrank (736 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,737,.inr (737 : Fin 828),.inr (Twins.rep (Joined.unrank (737 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,738,.inr (738 : Fin 828),.inr (Twins.rep (Joined.unrank (738 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,739,.inr (739 : Fin 828),.inr (Twins.rep (Joined.unrank (739 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,740,.inr (740 : Fin 828),.inr (Twins.rep (Joined.unrank (740 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,741,.inr (741 : Fin 828),.inr (Twins.rep (Joined.unrank (741 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,742,.inr (742 : Fin 828),.inr (Twins.rep (Joined.unrank (742 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,743,.inr (743 : Fin 828),.inr (Twins.rep (Joined.unrank (743 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,744,.inr (744 : Fin 828),.inr (Twins.rep (Joined.unrank (744 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,745,.inr (745 : Fin 828),.inr (Twins.rep (Joined.unrank (745 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,746,.inr (746 : Fin 828),.inr (Twins.rep (Joined.unrank (746 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,747,.inr (747 : Fin 828),.inr (Twins.rep (Joined.unrank (747 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,748,.inr (748 : Fin 828),.inr (Twins.rep (Joined.unrank (748 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,749,.inr (749 : Fin 828),.inr (Twins.rep (Joined.unrank (749 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,750,.inr (750 : Fin 828),.inr (Twins.rep (Joined.unrank (750 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,751,.inr (751 : Fin 828),.inr (Twins.rep (Joined.unrank (751 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,752,.inr (752 : Fin 828),.inr (Twins.rep (Joined.unrank (752 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,753,.inr (753 : Fin 828),.inr (Twins.rep (Joined.unrank (753 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,754,.inr (754 : Fin 828),.inr (Twins.rep (Joined.unrank (754 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,755,.inr (755 : Fin 828),.inr (Twins.rep (Joined.unrank (755 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,756,.inr (756 : Fin 828),.inr (Twins.rep (Joined.unrank (756 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,757,.inr (757 : Fin 828),.inr (Twins.rep (Joined.unrank (757 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,758,.inr (758 : Fin 828),.inr (Twins.rep (Joined.unrank (758 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,759,.inr (759 : Fin 828),.inr (Twins.rep (Joined.unrank (759 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,760,.inr (760 : Fin 828),.inr (Twins.rep (Joined.unrank (760 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,761,.inr (761 : Fin 828),.inr (Twins.rep (Joined.unrank (761 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,762,.inr (762 : Fin 828),.inr (Twins.rep (Joined.unrank (762 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,763,.inr (763 : Fin 828),.inr (Twins.rep (Joined.unrank (763 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,764,.inr (764 : Fin 828),.inr (Twins.rep (Joined.unrank (764 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,765,.inr (765 : Fin 828),.inr (Twins.rep (Joined.unrank (765 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,766,.inr (766 : Fin 828),.inr (Twins.rep (Joined.unrank (766 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,767,.inr (767 : Fin 828),.inr (Twins.rep (Joined.unrank (767 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,768,.inr (768 : Fin 828),.inr (Twins.rep (Joined.unrank (768 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,769,.inr (769 : Fin 828),.inr (Twins.rep (Joined.unrank (769 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,770,.inr (770 : Fin 828),.inr (Twins.rep (Joined.unrank (770 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,771,.inr (771 : Fin 828),.inr (Twins.rep (Joined.unrank (771 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,772,.inr (772 : Fin 828),.inr (Twins.rep (Joined.unrank (772 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,773,.inr (773 : Fin 828),.inr (Twins.rep (Joined.unrank (773 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,774,.inr (774 : Fin 828),.inr (Twins.rep (Joined.unrank (774 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,775,.inr (775 : Fin 828),.inr (Twins.rep (Joined.unrank (775 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,776,.inr (776 : Fin 828),.inr (Twins.rep (Joined.unrank (776 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,777,.inr (777 : Fin 828),.inr (Twins.rep (Joined.unrank (777 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,778,.inr (778 : Fin 828),.inr (Twins.rep (Joined.unrank (778 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,779,.inr (779 : Fin 828),.inr (Twins.rep (Joined.unrank (779 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,780,.inr (780 : Fin 828),.inr (Twins.rep (Joined.unrank (780 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,781,.inr (781 : Fin 828),.inr (Twins.rep (Joined.unrank (781 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,782,.inr (782 : Fin 828),.inr (Twins.rep (Joined.unrank (782 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,783,.inr (783 : Fin 828),.inr (Twins.rep (Joined.unrank (783 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,784,.inr (784 : Fin 828),.inr (Twins.rep (Joined.unrank (784 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,785,.inr (785 : Fin 828),.inr (Twins.rep (Joined.unrank (785 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,786,.inr (786 : Fin 828),.inr (Twins.rep (Joined.unrank (786 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,787,.inr (787 : Fin 828),.inr (Twins.rep (Joined.unrank (787 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,788,.inr (788 : Fin 828),.inr (Twins.rep (Joined.unrank (788 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,789,.inr (789 : Fin 828),.inr (Twins.rep (Joined.unrank (789 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,790,.inr (790 : Fin 828),.inr (Twins.rep (Joined.unrank (790 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,791,.inr (791 : Fin 828),.inr (Twins.rep (Joined.unrank (791 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,792,.inr (792 : Fin 828),.inr (Twins.rep (Joined.unrank (792 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,793,.inr (793 : Fin 828),.inr (Twins.rep (Joined.unrank (793 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,794,.inr (794 : Fin 828),.inr (Twins.rep (Joined.unrank (794 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,795,.inr (795 : Fin 828),.inr (Twins.rep (Joined.unrank (795 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,796,.inr (796 : Fin 828),.inr (Twins.rep (Joined.unrank (796 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,797,.inr (797 : Fin 828),.inr (Twins.rep (Joined.unrank (797 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,798,.inr (798 : Fin 828),.inr (Twins.rep (Joined.unrank (798 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,799,.inr (799 : Fin 828),.inr (Twins.rep (Joined.unrank (799 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,800,.inr (800 : Fin 828),.inr (Twins.rep (Joined.unrank (800 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,801,.inr (801 : Fin 828),.inr (Twins.rep (Joined.unrank (801 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,802,.inr (802 : Fin 828),.inr (Twins.rep (Joined.unrank (802 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,803,.inr (803 : Fin 828),.inr (Twins.rep (Joined.unrank (803 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,804,.inr (804 : Fin 828),.inr (Twins.rep (Joined.unrank (804 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,805,.inr (805 : Fin 828),.inr (Twins.rep (Joined.unrank (805 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,806,.inr (806 : Fin 828),.inr (Twins.rep (Joined.unrank (806 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,807,.inr (807 : Fin 828),.inr (Twins.rep (Joined.unrank (807 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,808,.inr (808 : Fin 828),.inr (Twins.rep (Joined.unrank (808 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,809,.inr (809 : Fin 828),.inr (Twins.rep (Joined.unrank (809 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,810,.inr (810 : Fin 828),.inr (Twins.rep (Joined.unrank (810 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,811,.inr (811 : Fin 828),.inr (Twins.rep (Joined.unrank (811 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,812,.inr (812 : Fin 828),.inr (Twins.rep (Joined.unrank (812 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,813,.inr (813 : Fin 828),.inr (Twins.rep (Joined.unrank (813 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,814,.inr (814 : Fin 828),.inr (Twins.rep (Joined.unrank (814 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,815,.inr (815 : Fin 828),.inr (Twins.rep (Joined.unrank (815 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,816,.inr (816 : Fin 828),.inr (Twins.rep (Joined.unrank (816 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,817,.inr (817 : Fin 828),.inr (Twins.rep (Joined.unrank (817 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,818,.inr (818 : Fin 828),.inr (Twins.rep (Joined.unrank (818 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,819,.inr (819 : Fin 828),.inr (Twins.rep (Joined.unrank (819 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,820,.inr (820 : Fin 828),.inr (Twins.rep (Joined.unrank (820 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,821,.inr (821 : Fin 828),.inr (Twins.rep (Joined.unrank (821 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,822,.inr (822 : Fin 828),.inr (Twins.rep (Joined.unrank (822 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,823,.inr (823 : Fin 828),.inr (Twins.rep (Joined.unrank (823 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,824,.inr (824 : Fin 828),.inr (Twins.rep (Joined.unrank (824 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,825,.inr (825 : Fin 828),.inr (Twins.rep (Joined.unrank (825 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,826,.inr (826 : Fin 828),.inr (Twins.rep (Joined.unrank (826 : Fin 828))),,,New joint classes of rows 137 and 139
+Twin,827,.inr (827 : Fin 828),.inr (Twins.rep (Joined.unrank (827 : Fin 828))),,,New joint classes of rows 137 and 139

@@ -1,0 +1,168 @@
+\documentclass[11pt]{article}
+\usepackage[margin=0.88in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,array,xcolor,graphicx,tikz}
+\usepackage[colorlinks=true,linkcolor=blue!55!black,urlcolor=blue!58!black]{hyperref}
+\definecolor{ink}{HTML}{172035}
+\definecolor{muted}{HTML}{52647C}
+\definecolor{violet}{HTML}{6145AE}
+\definecolor{amber}{HTML}{A85812}
+\hypersetup{pdfauthor={Guilherme Souza},pdftitle={Square and hexagonal faces in hyperbolic three-space: a certified finite census}}
+\newtheorem{theorem}{Theorem}
+\newcommand{\HH}{\mathbb H^3}
+\newcommand{\file}[1]{\texttt{\detokenize{#1}}}
+\newcommand{\prooflink}[2]{#2}
+\setlength{\emergencystretch}{2em}
+\raggedbottom
+\begin{document}
+\noindent{\small\color{violet}\bfseries DISCRETE GEOMETRY}\hfill{\small\color{muted}Research preprint}\\[10pt]
+{\LARGE\bfseries\color{ink} Square and hexagonal faces in\\[-1pt]hyperbolic three-space\par}
+\vspace{5pt}\noindent{\large A Lean-certified census of 971 honeycombs}\par
+\vspace{10pt}\noindent{\large Guilherme Souza}\par
+\noindent{\small AI research collaborators: Solace and Astra}\par
+\vspace{4pt}
+
+\begin{abstract}
+We classify a specified family of face-to-face, vertex-transitive honeycombs in curvature $-1$ hyperbolic three-space, with compact convex cells whose facets are regular geodesic squares or hexagons. At the common edge parameter $\tanh^2(\ell/2)=(3+\sqrt{33})/12$, a pinned Lean development proves physical realization for all $2{,}237$ original settings, also presented as an extended population of $8{,}209$ tagged records. Each population has exactly 971 classes up to all ambient isometries and exactly 971 up to orientation-preserving isometries. The proof assembles compatible collections of certified pieces, recovers the original atomic subdivision from the unmarked cells, and checks congruence in both directions. The theorem is relative to the stated populations, not an unrestricted enumeration. We distinguish the kernel-checked correspondence from the independently regenerated historical input bank.
+\end{abstract}
+
+\section{The finite statement}
+Let a \emph{native family} be the set of placed cells of a tiling of $\HH$, with no presentation labels, erased facets or selected vertex flags retained as extra data. Ambient equivalence means that one global hyperbolic isometry carries one such set to the other; proper equivalence restricts the isometry to preserve orientation. A \emph{setting} below means a particular archived action and a literal facet-erasure choice for that action. Tags or a different action presenting the same placed geometry do not, by themselves, give new classes.
+
+\begin{theorem}[Bounded physical census]\label{thm:census}
+Take the original population consisting of the first six supported canonical headers E00, E01, E02, E03, E04 and E07, followed by canonical E08 rows 12, 137 and 139, with exactly the settings specified in the pinned census. Every setting determines a physically realized, locally finite, face-to-face and vertex-transitive tiling of $\HH$ by compact convex native cells with regular square or hexagonal facets at the common parameter above. The $2{,}237$ original settings have 971 ambient and 971 proper classes. The $8{,}209$ tagged presentations in the extended population are also physically realized and have the same two class counts, with no additional physical classes.
+\end{theorem}
+
+The Lean endpoints are \file{Joined.census_2237} and \file{Joined.census_8209}; \file{Joined.correspondence} supplies the two comparisons. The full namespace ends in \file{Frontier.Eight.Twins.Joined}. Both equivalence relations are the kernel of the \emph{same} surjective label, a stronger statement than equality of their counts alone. No ambient class in the covered set splits under proper motions. Neither population is claimed to contain all honeycombs at this parameter.
+
+
+\clearpage
+\section{Context and related work}
+Regular and uniform tessellations provide natural examples of polyhedra that tile a constant-curvature space. The Coxeter and Wythoff constructions, reviewed by Martelli~\cite{martelli}, give many such examples from reflection data. Klitzing's hyperbolic tables~\cite{klitzing} catalogue named honeycombs and their incidences, while Longo's \emph{Tiling Atlas} makes search data and its stated limits inspectable~\cite{longo}. The catalogue and the present theorem answer different questions: a catalogue supplies examples and comparison data, while Theorem~\ref{thm:census} identifies when two members of one specified population define the same tiling by their original, unmarked cells.
+
+Symmetry-based enumeration also has precedents beyond this hyperbolic setting. Dress, Huson and Moln\'ar classify face-transitive periodic tilings in Euclidean three-space using combinatorial symbols~\cite{dress}; Deza and Shtogrin study uniform Euclidean partitions and the geometry of their skeletons~\cite{deza}. Neither their transitivity hypotheses nor their equivalence problems are the ones used here. Duffield et al.~\cite{duffield} develop periodic polyhedral \emph{surfaces} in constant-curvature spaces by attaching prisms and antiprisms. Here the pieces are compact three-dimensional cells, and the resulting native cells must cover the entire hyperbolic space face to face.
+
+An earlier formalized fixed-metric census by Souza~\cite{previous} concerns tetrahedra, truncated tetrahedra and truncated octahedra at edge length $\operatorname{arcosh}(8)$. The present inventory and metric are different; no classes from that result are added to the count here.
+
+The bounded census below starts with specified atomic actions. It certifies selected erasures geometrically and compares the unmarked tilings that result. This is why the input tables, the geometric realization, and the final equivalence relation are accounted for separately.
+
+\section{From local pieces to placed cells}\label{sec:pieces}
+A canonical atomic arrangement consists of smaller exact polyhedra (not anonymous graph vertices); at this metric the physical types in use are cubes and hexagonal prisms. The action records flags and transitions in the placed arrangement. A facet may be kept as a physical wall or erased so its atomic neighbors become part of the same native cell. The resulting cells are unions of atoms. An arbitrary erasure need not give admissible cells: the exposed faces must be actual supporting facets, the merged body must be compact and convex, and the full family must tile $\HH$.
+
+For a component, its \emph{support} is the set of atomic orbits it owns and its \emph{word} specifies erased facet orbits. On the two large E08 rows, the certificate for each individual positive piece supplies geometric section evidence. If positive supports are disjoint, the assembly theorem assigns every occupied atom to its selected owner, leaving one singleton for every uncovered atom. Internal rank-three crossings cannot change that owner. Hence local section evidence, walls and intrinsic recovery can be assembled without assuming that the union of all possible marks is an admissible body. This is the reusable step: a whole compatible menu inherits physical evidence from certificates for its pieces. See \prooflink{E08-TWIN-NATIVE-GEOMETRY.md}{geometry proof notes} and \prooflink{NativeDisjointPieceAssembly.lean}{assembly theorem}.
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[x=1cm,y=1cm,> = stealth, font=\small]
+  \foreach \x/\title/\sub in {0/A. Atomic orbits/Separate owners,5.1/B. Erase a wall/Select a positive piece,10.2/C. Grouped owner/Keep the exterior} {
+    \node[anchor=west,font=\bfseries,text=ink] at (\x,2.0) {\title};
+    \node[anchor=west,text=muted,font=\footnotesize] at (\x,1.66) {\sub};
+  }
+  \fill[violet!9] (0,0.35) rectangle (1.66,1.25); \fill[amber!14] (1.66,0.35) rectangle (3.32,1.25);
+  \draw[ink,thick] (0,0.35) rectangle (3.32,1.25); \draw[ink,thick] (1.66,0.35)--(1.66,1.25);
+  \node at (.83,.8) {11}; \node at (2.49,.8) {14};
+  \fill[violet!9] (5.1,0.35) rectangle (8.42,1.25); \draw[ink,thick] (5.1,0.35) rectangle (8.42,1.25);
+  \draw[amber,dashed,very thick] (6.76,0.35)--(6.76,1.25);
+  \node[font=\footnotesize,text=amber] at (6.76,-.02) {facet bit 19};
+  \fill[violet!20] (10.2,0.35) rectangle (13.52,1.25); \draw[violet,very thick] (10.2,0.35) rectangle (13.52,1.25);
+  \node at (11.86,.8) {one support};
+  \draw[->,muted] (3.6,.8)--(4.8,.8); \draw[->,muted] (8.7,.8)--(9.9,.8);
+\end{tikzpicture}
+\caption{One certified positive piece in canonical E08 row 12: support $18432=2^{11}+2^{14}$ and facet word $524288=2^{19}$. The rectangles depict orbit ownership, not individual atoms or a metric view. Orbit multiplicities matter: the realized local body contains one cube and two hexagonal prisms, with 24 extreme vertices, 14 square facets and four hexagonal facets. See the \prooflink{E08-ROW12-GEOMETRY.md}{row-12 geometry receipt}.}
+\label{fig:ownership}
+\end{figure}
+
+\subsection{Worked example: a cube with two prism neighbors}
+\label{sec:example}
+Start with the three atoms at the left of Figure~\ref{fig:merge}: a cube and a hexagonal prism attached to each of two opposite square faces. The two shared squares are boundaries in the atomic tiling. Erasing them means treating the union as one original cell; no vertices move and no new solid is inserted. The two orbit labels in Figure~\ref{fig:ownership} encode this choice. They are orbit labels, not a count of the three atoms seen in the picture.
+
+Why does this work here? A union can fail to be convex even when the pieces meet face to face. For the specific row-12 word $524288$, the geometric certificate identifies the retained supporting planes and checks the convex body they bound. After erasure there are 24 extreme vertices. The exterior consists of 14 regular square facets and four regular hexagonal facets; the two amber squares are internal and no longer count as facets. The rendering is a Klein projection of that certified body, not a convexity test.
+
+The local drawing still does not show an entire honeycomb. The certificate uses the same marked face orbits throughout the chosen atomic action, so the rule applies equivariantly to the copies of this piece. Compatible choices have disjoint atomic supports; every uncovered atom remains a singleton. The assembly check verifies the placed cells and their shared boundary faces. Finally, the intrinsic recovery check lets us recover the atoms from the unmarked native cells, so comparing two such tilings does not depend on the conveniently highlighted root.
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=\linewidth]{figures/row12-merge.png}
+\caption{The certified row-12 choice with word $524288$. The left view shows the cube, the two prisms and the two shared squares in amber. The right view shows the convex cell after erasure. The outer geometry is unchanged. Both panels are Klein projections of the same placed atoms.}
+\label{fig:merge}
+\end{figure}
+
+
+\section{From geometry back to the census}
+\paragraph{Necessity.}
+The physical certificates recover the atoms intrinsically from the native cells. Consequently an isometry of the unmarked family respects the recovered atomic data and the same-owner relation. A placed flag then gives a test: compare the atomic tags and erased-wall bits after each finite sequence of rank transitions. If observations differ, the putative image flag cannot come from an isometry. This step prevents a combinatorial code from being mistaken for an invariant without a geometric bridge.
+
+On rows 137 and 139, synchronized products enumerate the possible alignments. Observed facet bits yield checked signatures: equality on a chart forces the same label, using the strictly ordered signature dictionary on that chart. This excludes other identifications within the new population. Away from the nine shared labels, the new presentations require 132 distinguishable flag behaviors. The earlier 132-class inventory has representatives using fewer than 132 states. A separate returning-rank-path check rejects each possible root image on E08 row 12, which also has 132 presented states. The two exclusions use different arguments because a presentation size alone is not an invariant.
+
+\paragraph{Sufficiency and orientation.}
+Matching labels are not accepted merely because no distinguishing probe was found. Lean builds actual proper transports to representatives. On each large row the nonshared settings are paired by a returning product based at flag 121; the shared cross-row matches have explicit product transports and then proper maps to the prior physical families. The geometric orientation witnesses give the proper comparison, while proper maps are automatically ambient maps. Taken together, the two directions yield the same quotient key for both relations.
+
+\paragraph{Two distinct global choices.}
+At the orbit level, E08 row 12 has two positive pieces of equal support cardinality whose supports intersect: $(4224,32768)$ and $(4608,65536)$, written as (support mask, facet word). Both admit a physical realization separately; selecting both is not allowed. Their row-12 words give different global classes. The root cells in Figure~\ref{fig:comparison} contain the same three cubes and one prism, but the prism attaches differently. The pictures illustrate the placement; exclusion of all admissible global root images is what distinguishes the two classes. The equal orbit count is a controlled comparison, \emph{not} a claim that the complete metric inventories of their placed cells coincide. This example separates the notions of support size, compatibility and global congruence; Figure~\ref{fig:ownership} illustrates the different, disjoint piece with word $524288$.
+
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=\linewidth]{figures/row12-comparison.png}
+\caption{Two choices in E08 row 12, viewed from a common rooted frame. Both local cells consist of three cubes and one hexagonal prism. The placement differs, and the equivalence test proves that the corresponding full native tilings are distinct.}
+\label{fig:comparison}
+\end{figure}
+
+\section{Counting without double-counting}\label{sec:count}
+The worked example shows what a single setting contributes: one physically realized native tiling before taking the quotient. In the certified population, adding the twelve row-12 settings to the first 551 settings increases the class count from 132 to 143. Thus only eleven classes are added at this step. The count is taken over the entire native tiling, not over its atoms, the number of erased walls, or the shape visible at a selected root. Tags may change the description without changing the placed family.
+
+The full counts come from the image of the common label, rather than from the raw number of markings. Table~\ref{tab:count} shows the accounting. The two rows have $423+423-9=837$ classes in their union; the nine shared classes already occur in the preceding 143-class population. Hence exactly $837-9=828$ classes are new, giving $143+828=971$. In set notation, let $P$ be the preceding classes and $A,B$ those of rows 137 and 139. The transports certify $P\cap(A\cup B)=A\cap B$, and this common set has nine classes. Hence the two subtractions account for different steps: first identifying duplicates between the two rows, then excluding classes already in $P$. The common label describes both ambient and proper equivalence, so the same calculation gives both totals. Counting every tagged record separately changes the population size, not the quotient.
+
+\begin{table}[htbp]
+\centering
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Certified population & Presentations & Ambient & Proper\\
+\midrule
+E00--E04 and E07; originals & 551 &132&132\\
+Add E08 row 12; originals &563&143&143\\
+E08 row 137 alone &837&423&423\\
+E08 row 139 alone &837&423&423\\
+Both large rows &1,674&837&837\\
+All covered original settings &2,237&971&971\\
+All covered tagged presentations &8,209&971&971\\
+\bottomrule
+\end{tabular}
+\caption{Only the two isolated large-row lines are noncumulative in the central block. The large-row union meets the earlier 143-class population in exactly nine classes, the same nine shared by the two rows.}
+\label{tab:count}
+\end{table}
+
+The supplement indexes the actual finite type used by \file{Joined.number}, namely \(\bigl(\texttt{Frontier.Code}\oplus \operatorname{Fin}11\bigr)\oplus \operatorname{Fin}828\). Its data distinguish keys from representative renderings: the earlier 132 keys, the eleven new row-12 labels, and the 828 ranked twin-row additions. Each key in the supplement describes a Lean code and how its realization is obtained, not a guessed public catalogue number. The full tagged record set is not an extra family of classes.
+
+\section{Reproduction and limits}
+\paragraph{Kernel-certified.}
+The pinned \prooflink{TwinPreviousCensus.lean}{top-level census source} proves physical realization and both quotient cardinalities for the literal populations. \prooflink{TwinHistoricalCensus.lean}{The bank exact-cover theorem} proves that a good cover of each supplied large-row component bank arises from a unique setting, and conversely. On each row the bank has one zero singleton per atom orbit and 17 positive pieces. Choosing nonintersecting positive supports determines the zero singletons uniquely. Exhaustiveness is with respect to those supplied components, not to arbitrary polyhedra or arbitrary actions.
+
+\paragraph{Executable input binding.}
+Canonical rows 137 and 139 index one-based lines 256 and 258 in the historical longer-metric bank. The \prooflink{E08-CANONICAL-SCREEN.md}{screen receipt} records regeneration and digests for the historical streams. Recovering those byte streams and tracing their provenance is separate from Lean checking a finite equality on their literal contents. The prior tagged E15 binding also inherits the distinction between the proven canonical indexed presentations and external checks on archive integer encodings. A finite language count or an exact support cover alone is not a proof of convex global realization.
+
+\paragraph{Replay.}
+The development uses Lean 4~\cite{lean}. The companion repository records the checked endpoint and the input provenance. Prepare the E08 screen using the documented input runner and original endpoint worker; pin Lean 4.24.0. Set \file{LEAN_PATH} to the earlier verified row-12 baseline, shared geometry and pinned mathlib object paths. Use new, separate writable directories. From the pinned free-inventory folder, run:
+\begin{verbatim}
+python3 -B replay_e08_canonical_screen.py SCREEN --worker WORKER
+python3 -B replay_e08_twin_composed.py BUILD --screen SCREEN
+\end{verbatim}
+The first command regenerates and verifies the historical screen; the second regenerates the proof modules and checks closure. The recorded two independent build directories matched all 73 local module sources and proof objects. The \prooflink{LONG-ERASURE-MENU/e08-twin-composed-kernel.json}{kernel receipt} pins nine external imports and 116 named axiom reports; the reports use only \file{propext}, \file{Classical.choice} and \file{Quot.sound}. Earlier proof objects are reused, so a replay must obtain or rebuild those dependencies, not assume they are part of the PDF source. The companion repository distinguishes the recorded builds from the clean-checkout replay of the release bundle.
+
+\paragraph{Open work.}
+The census covers 1,686 of the 15,515 original E08 settings at the pinned checkpoint. This does not imply that the remaining settings have no realizations, that they add a particular number of classes, or that the historical E08 universe is an unrestricted classification of hyperbolic honeycombs. The next geometric task is to establish supporting sections, assembly and comparison outside the covered families. Subsequent certified results are excluded here. This bounded theorem also makes no claim about an exhaustive classification over different edge lengths.
+
+\noindent Guilherme Souza directed the research and is responsible for mathematical verification and any release decision. Solace and Astra assisted with proof exploration, exact computation and manuscript preparation.
+
+\begin{thebibliography}{9}
+\bibitem{martelli} B.~Martelli, \emph{An introduction to Coxeter polyhedra}. \href{https://arxiv.org/abs/2601.07552v3}{arXiv:2601.07552v3}, 2026.
+\bibitem{klitzing} R.~Klitzing, \emph{Hyperbolic tessellations}, online incidence tables. Cyclotruncated octahedral--cubic honeycomb, catalogue entry \texttt{x3x4o3o4a}.
+\bibitem{longo} A.~Longo, \emph{The Tiling Atlas}. GitHub project and \href{https://github.com/AlessandroLongo23/TilingAtlas/blob/60a38865f17fd56a7efa055a94bd720da86a4b37/docs/H3_SEARCH_LIMITS.md}{hyperbolic search scope at commit \texttt{60a3886}}; \href{https://www.thetilingatlas.com/}{online catalogue}.
+\bibitem{dress} A.~W.~M.~Dress, D.~H.~Huson and E.~Moln\'ar, The classification of face-transitive periodic three-dimensional tilings. \emph{Acta Crystallogr. A} \textbf{49} (1993), 806--817. \href{https://doi.org/10.1107/S010876739300354X}{DOI}.
+\bibitem{deza} M.~Deza and M.~Shtogrin, Uniform partitions of 3-space, their relatives and embedding. \emph{European J. Combin.} \textbf{21} (2000), 807--814. \href{https://doi.org/10.1006/eujc.1999.0385}{DOI}.
+\bibitem{duffield} C.~Duffield, D.~Freese, W.~Holt, M.~Weber and R.~Yol, Periodic polyhedra in spaces of constant curvature. \emph{Discrete Comput. Geom.} \textbf{76} (2026), 91--120. \href{https://doi.org/10.1007/s00454-025-00764-z}{DOI}.
+\bibitem{previous} G.~Souza, \emph{A fixed-metric census of vertex-transitive hyperbolic honeycombs}. Research preprint and Lean source, 2026. \href{https://github.com/gqgs/hyperbolic-honeycomb-census}{GitHub repository}.
+\bibitem{lean} L.~de~Moura and S.~Ullrich, The Lean 4 theorem prover and programming language. In \emph{Automated Deduction -- CADE 28}, LNCS 12699, Springer (2021), 625--635. \href{https://doi.org/10.1007/978-3-030-79876-5_37}{DOI}.
+\end{thebibliography}
+\end{document}
+

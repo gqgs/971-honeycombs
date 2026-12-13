@@ -1,0 +1,20 @@
+{
+  "README.md": "1aca8dc5e579a80aa6f478b3e9fe7e3687529a4f227f30b33fb209ae8c9ce3ab",
+  "RELEASE.md": "a4bfc3b62f654e40aac60a08506443ba3f1ad050fc6511a38381c606b3e05025",
+  "LICENSE.md": "f7247dd8364c0ee5641e64566ccc4385881bfcbe77ad0508185166db7618a607",
+  "LICENSE-APACHE-2.0": "8c6db340475136df3c1201d458fa5755698eace76e510471ecc9d857d6083dac",
+  "CITATION.cff": "ed6e0e821b34687aea112af24e167ea8c5f698c17518add28ccb54875d3071a1",
+  "lean-toolchain": "42779d67b81608af8a12aa4328d2ab47ca201925b3b2bd68369587b5340bb434",
+  "paper/manuscript.tex": "3939fe76e6706df38207361d94edcd58b8ce24a81c1338796ebf6993884bcf00",
+  "paper/manuscript.pdf": "5d8bcb876f44010287997700dce523410e6facdf1b70c2c8a969db0cc64623f5",
+  "paper/figures/row12-comparison.png": "116707e13933b3a77bdcb3708be8f340ae186f0c71b5d8a1abf6dd4ee370a2f2",
+  "paper/figures/row12-merge.png": "762544b57c5855342321840c06d7efe369bb507b4fec0d658799a27b00b8b1a2",
+  "data/class-keys-971.csv": "e507eb9f561281af07433b0a96608e751ecdc2f13e6306de83f6a6e9fbd83de6",
+  "data/class-keys-971.html": "594f972322a508cd4eee132054ede6e6a0db1acfad6f3600963ecf1dd71af670",
+  "proof/README.md": "68aa6aa0d595bd68c7e804057d5f0791507f510515287f44b5df08710ab1339b",
+  "proof/TwinHistoricalCensus.lean": "53814a18fff2a9f573972e2372ad958e8b3b7f6e4fd44359ef65aa6a2609d7e1",
+  "proof/TwinPreviousCensus.lean": "6d48aa4f92794b01d0b257749cc6bdf7a26caf61a5ec95a56a372f2332a4beb6",
+  "proof/replay_e08_canonical_screen.py": "844ab72d0aff653254b85279c82a9d913c99f53d41e58ab199f1025d37380fab",
+  "proof/replay_e08_twin_composed.py": "a5d0229b56250144d660c0ca9b60d1cd7995c0eac6ccb93b48377d30699fc579",
+  "tools/check-package.py": "a6fd14f8636e7561a7f746bcea291936f42f2a07c4cb0ddf6fdfb925ca24fd63"
+}
