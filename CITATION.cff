@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "Use these metadata to cite the manuscript once publicly released."
+title: "Square and hexagonal faces in hyperbolic three-space: A Lean-certified census of 971 honeycombs"
+type: article
+authors:
+  - family-names: Souza
+    given-names: Guilherme
+repository-code: "https://github.com/gqgs/971-honeycombs"
