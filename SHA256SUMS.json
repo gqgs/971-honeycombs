@@ -1,5 +1,5 @@
 {
-  "README.md": "1aca8dc5e579a80aa6f478b3e9fe7e3687529a4f227f30b33fb209ae8c9ce3ab",
+  "README.md": "4799653886c237b362d2c8480a17cc8694918049cdf154582d3b57a64f6185f4",
   "RELEASE.md": "a4bfc3b62f654e40aac60a08506443ba3f1ad050fc6511a38381c606b3e05025",
   "LICENSE.md": "f7247dd8364c0ee5641e64566ccc4385881bfcbe77ad0508185166db7618a607",
   "LICENSE-APACHE-2.0": "8c6db340475136df3c1201d458fa5755698eace76e510471ecc9d857d6083dac",
@@ -16,5 +16,7 @@
   "proof/TwinPreviousCensus.lean": "6d48aa4f92794b01d0b257749cc6bdf7a26caf61a5ec95a56a372f2332a4beb6",
   "proof/replay_e08_canonical_screen.py": "844ab72d0aff653254b85279c82a9d913c99f53d41e58ab199f1025d37380fab",
   "proof/replay_e08_twin_composed.py": "a5d0229b56250144d660c0ca9b60d1cd7995c0eac6ccb93b48377d30699fc579",
-  "tools/check-package.py": "a6fd14f8636e7561a7f746bcea291936f42f2a07c4cb0ddf6fdfb925ca24fd63"
+  "tools/check-package.py": "a6fd14f8636e7561a7f746bcea291936f42f2a07c4cb0ddf6fdfb925ca24fd63",
+  "paper/projections/klein-exterior.webp": "7854fb10b6405b86491fa5deecdb6dbe993218722df3bf6759484732f6f3845b",
+  "paper/projections/klein-interior.webp": "a6e6b087d3d3ede8aaf5489ceaba9f42980941e196d4652e0686cdbb5c041ff3"
 }
