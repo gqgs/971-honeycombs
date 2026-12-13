@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "Use these metadata to cite the manuscript once publicly released."
+message: "If you use this work, please cite the manuscript using these metadata."
 title: "Square and hexagonal faces in hyperbolic three-space: A Lean-certified census of 971 honeycombs"
 type: article
 authors:

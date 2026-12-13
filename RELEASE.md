@@ -1,8 +1,7 @@
-# Release checklist
+# Scope and verification
 
-- [x] Stage the reader-facing manuscript, figures, class index, and proof entry points.
-- [x] Preserve the theorem and bounded 971-class scope. No follow-up manuscript or private review notes.
-- [x] Check document rendering, citations, payload hashes, and the 971 index keys.
-- [x] Package the transitive Lean sources and generated literal inputs for the stated Lean endpoints.
-- [ ] Independently replay the exact candidate bundle from a clean checkout and record the results.
-- [ ] Confirm licensing notices and approve the complete candidate before changing visibility.
+This research preprint classifies 971 honeycombs in the specified population. It does not claim an unrestricted census.
+
+The [replay guide](proof/README.md) distinguishes checking the supplied Lean sources from regenerating the historical enumeration. The [historical kernel receipt](proof/historical-kernel.json) supplies the expected proof-object hashes and axiom reports. The replay checks them against a fresh build of the project sources.
+
+The [manuscript](paper/manuscript.pdf), [class index](data/class-keys-971.html), text sources, figures, and proof are covered by the terms in [License](LICENSE.md).
