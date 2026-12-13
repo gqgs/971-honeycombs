@@ -1,5 +1,5 @@
 {
-  "README.md": "1077224a4c637d6a8d5d84f53569f35e107b53aa666561e93ed7bdc7f11d3b80",
+  "README.md": "49c1abc4a48970218c4d6a0e469380faaf9af6f299a0e6445cd027478b5ca4ba",
   "RELEASE.md": "9eeafb658852ab3962ed03dd5b642f80b6d49fb0909f546ac082a7ec19e5da9a",
   "LICENSE.md": "2192825fadf514275dedd8d8c45159f33de07277d3c209686c10ba72de800afb",
   "LICENSE-APACHE-2.0": "8c6db340475136df3c1201d458fa5755698eace76e510471ecc9d857d6083dac",
@@ -10,7 +10,7 @@
   "paper/figures/row12-comparison.png": "116707e13933b3a77bdcb3708be8f340ae186f0c71b5d8a1abf6dd4ee370a2f2",
   "paper/figures/row12-merge.png": "762544b57c5855342321840c06d7efe369bb507b4fec0d658799a27b00b8b1a2",
   "data/class-keys-971.csv": "e507eb9f561281af07433b0a96608e751ecdc2f13e6306de83f6a6e9fbd83de6",
-  "data/class-keys-971.html": "594f972322a508cd4eee132054ede6e6a0db1acfad6f3600963ecf1dd71af670",
+  "data/class-keys-971.html": "30ad856952a467e801e24f94170086f8d95d0d12362047f1803eaafcf97d328d",
   "proof/README.md": "5af6c57928cb9f8ec03b03081b9ab9269d38772fd262235d225a451534c55803",
   "proof/TwinHistoricalCensus.lean": "53814a18fff2a9f573972e2372ad958e8b3b7f6e4fd44359ef65aa6a2609d7e1",
   "proof/TwinPreviousCensus.lean": "6d48aa4f92794b01d0b257749cc6bdf7a26caf61a5ec95a56a372f2332a4beb6",

@@ -3,7 +3,7 @@
 This manuscript gives a Lean-verified census for a specified square/hexagon-faced family at one edge length. The 2,237 original settings and 8,209 tagged presentations give the same 971 classes, both up to ambient isometry and up to orientation-preserving isometry. This is not an unrestricted census.
 
 - [Manuscript](paper/manuscript.pdf) and [editable LaTeX](paper/manuscript.tex)
-- [Searchable class index](data/class-keys-971.html) and [CSV](data/class-keys-971.csv)
+- [Searchable class index](data/class-keys-971.html): download the HTML file from GitHub and open it in your browser. A [CSV version](data/class-keys-971.csv) is also available.
 - [Lean source and independent replay](proof/README.md)
 - [Citation metadata](CITATION.cff) and [licenses](LICENSE.md)
 
