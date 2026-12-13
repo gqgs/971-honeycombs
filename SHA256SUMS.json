@@ -1,6 +1,6 @@
 {
   "README.md": "1077224a4c637d6a8d5d84f53569f35e107b53aa666561e93ed7bdc7f11d3b80",
-  "RELEASE.md": "8fced45d28d2b3294fc993f743a806210e74b0e81217319da0bc424b97c2f8b4",
+  "RELEASE.md": "9eeafb658852ab3962ed03dd5b642f80b6d49fb0909f546ac082a7ec19e5da9a",
   "LICENSE.md": "2192825fadf514275dedd8d8c45159f33de07277d3c209686c10ba72de800afb",
   "LICENSE-APACHE-2.0": "8c6db340475136df3c1201d458fa5755698eace76e510471ecc9d857d6083dac",
   "CITATION.cff": "76251763a67576007fc4f9422ebe5d82e8606241c6146605bb965a8c96f74361",
@@ -1621,5 +1621,6 @@
   "proof/kernel/CanonicalMixedNativeFlagCover.lean": "cd15dd5572f4b53783c3a3369e1a58fb3c2ba1aa59551725a19780bd8577681d",
   "proof/kernel/BranchDevelopment.lean": "029b64bcac1a64e25a14c1badae317734a0716fbce4e83e36de42f44197dabee",
   "proof/kernel/AmbientCompact.lean": "c7e554093c1927f8ce04426009025da6ddf83dd76c214ba3715e2f71ec4e7b83",
-  "proof/kernel/ActualStar.lean": "bcbde4d7a820847ebc011d323ecc5a7c3cf57ca7ecff8ce2181326b73bc29e0a"
+  "proof/kernel/ActualStar.lean": "bcbde4d7a820847ebc011d323ecc5a7c3cf57ca7ecff8ce2181326b73bc29e0a",
+  "proof/replay-verification.json": "f39c5d1e6d082cdd24bf42629448fe17e2fa546b7f92a96ee06d917333f4422a"
 }
